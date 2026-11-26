@@ -3,7 +3,193 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <title>Sign In</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <link rel="stylesheet" href="style.css" />
   </head>
-  <body></body>
+
+  <body>
+    <header>
+      <nav>
+        <div class="nav_header">
+          <div class="left-nav">
+            <div class="nav_logo">
+              <i data-lucide="settings" class="logo"></i>
+            </div>
+
+            <p>
+              FIDELITY
+              <br />
+              <span class="member_text">Members</span>
+            </p>
+          </div>
+
+          <div class="right-nav">
+            <div class="lang_toggle">
+              <button class="lang_fr">FR</button>
+              <button class="lang_en">EN</button>
+            </div>
+
+            <div class="registry_sec">
+              <button class="regsistry_button">Registry staff portal</button>
+              <hr class="registry_hr" />
+            </div>
+          </div>
+        </div>
+
+        <hr class="nav_hr" />
+      </nav>
+
+      <div class="welcome_section">
+        <div class="welcome_container">
+          <h1>Welcome back</h1>
+
+          <div class="protect_section">
+            <i data-lucide="shield" class="shield_logo"></i>
+            <p class="protect_text">PIN protected</p>
+          </div>
+
+          <div class="currency_sec">
+            <i data-lucide="globe" class="globe_logo"></i>
+            <p class="currency_text">8 currencies</p>
+          </div>
+        </div>
+
+        <p class="card_identity">
+          One card for identity, transport, payments and community life in the
+          kingdom.
+        </p>
+      </div>
+    </header>
+
+    <main class="main_section">
+      <section class="left_main_section">
+        <h2>Sign in</h2>
+
+        <p class="email_address_text">
+          Use the email address you registered with.
+        </p>
+
+        <div class="sub_section">
+          <button class="sign_with_face_button">
+            <i data-lucide="scan-face" class="scan_face"></i>
+            Sign in with fingerprint or Face ID
+          </button>
+
+          <div class="or_password_section">
+            <hr />
+            <p>or use your password</p>
+            <hr />
+          </div>
+
+          <div class="form_group">
+            <label for="email">Email address</label>
+            <input type="email" id="email" placeholder="you@example.com" />
+          </div>
+
+          <div class="form_group">
+            <div class="password_forgot_password">
+              <label for="password">Password</label>
+              <a href="#">Forgot password?</a>
+            </div>
+
+            <div class="password_input">
+              <input type="password" id="password" placeholder="••••••••••••" />
+
+              <button type="button" class="show_button">Show</button>
+            </div>
+          </div>
+
+          <button class="sign_in">Sign in</button>
+
+          <div class="account_alert">
+            <i data-lucide="shield" class="alert_icon"></i>
+
+            <p>
+              Accounts lock for 15 minutes after 5 wrong attempts. We email you
+              about every new sign-in.
+            </p>
+          </div>
+
+          <div class="create_account_section">
+            <p>New to Fidelity?</p>
+            <button class="create_account">Create an account</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="right_main_section">
+        <div class="fidelity_card">
+          <div class="card_nav_bar">
+            <div class="card_brand">
+              <i data-lucide="settings"></i>
+              <h3>FIDELITY CARD</h3>
+            </div>
+
+            <p class="premium_badge">PREMIUM</p>
+          </div>
+
+          <div class="card_main_section">
+            <div class="card_image"></div>
+
+            <div class="card_line">
+              <div class="card_line_1"></div>
+              <div class="card_line_2"></div>
+              <div class="card_line_3"></div>
+            </div>
+          </div>
+
+          <div class="card_bottom_section">
+            <div class="card_number">
+              <p>•••• 817-3</p>
+            </div>
+
+            <div class="card_valid_date">Valid to 10/2028</div>
+          </div>
+        </div>
+
+        <div class="card_online">
+          <h4>Your card, online</h4>
+
+          <div class="card_check_section">
+            <i data-lucide="check"></i>
+            <p>See your card and its validity</p>
+          </div>
+
+          <div class="card_check_section">
+            <i data-lucide="check"></i>
+            <p>Show your QR code for verification</p>
+          </div>
+
+          <div class="card_check_section">
+            <i data-lucide="check"></i>
+            <p>Renew, upgrade or report a lost card</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script>
+      lucide.createIcons();
+
+      const showButton = document.querySelector(".show_button");
+      const passwordInput = document.querySelector("#password");
+
+      showButton.addEventListener("click", () => {
+        const isPassword = passwordInput.type === "password";
+
+        passwordInput.type = isPassword ? "text" : "password";
+        showButton.textContent = isPassword ? "Hide" : "Show";
+      });
+    </script>
+  </body>
 </html>
