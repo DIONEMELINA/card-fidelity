@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Staff Portal</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="fidelity_staff_portal.css" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <div class="nav_header">
+          <div class="left-nav">
+            <div class="nav_logo">
+              <i data-lucide="settings" class="logo"></i>
+            </div>
+
+            <p>
+              FIDELITY
+              <br />
+              <span class="staff_text">Staff portal </span>
+            </p>
+          </div>
+
+          <div class="right-nav">
+            <div class="lang_toggle">
+              <button class="lang_fr">FR</button>
+              <button class="lang_en">EN</button>
+            </div>
+
+            <div class="registry_sec">
+              <button class="regsistry_button">Registry staff portal</button>
+              <hr class="registry_hr" />
+            </div>
+          </div>
+        </div>
+
+        <hr class="nav_hr" />
+      </nav>
+
+      <div class="welcome_section">
+        <div class="welcome_container">
+          <h1>Staff and administrators</h1>
+
+          <div class="protect_section">
+            <i data-lucide="dot" class="shield_logo"></i>
+            <p class="protect_text">Restricted</p>
+          </div>
+
+          <div class="currency_sec">
+            <i data-lucide="globe" class="globe_logo"></i>
+            <p class="currency_text">staff.fidelitycard.cd</p>
+          </div>
+        </div>
+
+        <p class="card_identity">Restricted access to the Fidelity registry.</p>
+      </div>
+    </header>
+
+    <main>
+      <section class="left_main_section">
+        <h2>Staff sign in</h2>
+        <p class="sub_heading_text">
+          Use the staff ID and password issued by the super admin.
+        </p>
+
+        <div class="staff_id">
+          <label for="text">Staff ID</label>
+          <input type="text" placeholder="FC-STAFF-0012" />
+        </div>
+
+        <div class="form_group">
+          <div class="password_forgot_password">
+            <label for="password">Password</label>
+            <a href="#">Forgot password?</a>
+          </div>
+
+          <div class="password_input">
+            <input type="password" id="password" placeholder="••••••••••••" />
+
+            <button type="button" class="show_button">Show</button>
+          </div>
+        </div>
+
+        <div class="staff_pin">
+          <p>Staff PIN · required</p>
+
+          <div class="input_password">
+            <input type="password" />
+            <input type="password" />
+            <input type="password" />
+            <input type="password" />
+            <input type="password" />
+            <input type="password" />
+          </div>
+        </div>
+
+        <div class="authorised_personnel_highlight">
+          <i data-lucide="shield"></i>
+          <p>
+            Authorised personnel only. Access is limited to registered office
+            networks, and every sign-in is recorded in the audit log.
+          </p>
+        </div>
+
+        <div class="lost_credential_section">
+          <p>Lost your credentials? <a href="">Contact the super admin. </a></p>
+          <a href="">Public sign in</a>
+        </div>
+      </section>
+      <section></section>
+
+      <section class="right_main_section">
+        <div class="staff_card">
+          <div class="card_nav">
+            <i data-lucide="settings" class="logo"></i>
+            <p>staff.fidelitycard.cd</p>
+          </div>
+          <p class="staff_portal_text">Registry staff portal</p>
+          <h3>Restricted</h3>
+        </div>
+
+        <div class="after_you_sign_check">
+          <h4>After you sign in</h4>
+          <div class="sign_in_checks">
+            <i data-lucide="check"></i>
+            <p>Officers land on their dashboard</p>
+          </div>
+          <div class="sign_in_checks">
+            <i data-lucide="check"></i>
+            <p>Admins land on the admin console</p>
+          </div>
+          <div class="sign_in_checks">
+            <i data-lucide="check"></i>
+            <p>Your role decides what you can see</p>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
