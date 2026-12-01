@@ -46,8 +46,6 @@ body {
   color: var(--primary_text_color);
 }
 
-/* NAVIGATION */
-
 nav {
   padding-top: 13px;
 }
@@ -166,8 +164,6 @@ nav {
   background: rgba(255, 255, 255, 0.22);
 }
 
-/* WELCOME SECTION */
-
 .welcome_section {
   padding: 34px 33px 0;
 }
@@ -180,9 +176,9 @@ nav {
 
 .welcome_container h1 {
   color: var(--white_text);
-  font-size: 40px;
+  font-size: 35px;
   font-weight: 500;
-  letter-spacing: -1.5px;
+
   margin-right: 1px;
 }
 
@@ -212,7 +208,7 @@ nav {
 .protect_section p,
 .currency_sec p {
   color: var(--white_text);
-  font-size: 12px;
+  font-size: 11px;
   font-weight: 400;
   white-space: nowrap;
 }
@@ -220,11 +216,9 @@ nav {
 .card_identity {
   margin-top: 11px;
   color: var(--white_text);
-  font-size: 13px;
+  font-size: 11px;
   font-weight: 400;
 }
-
-/* MAIN SECTION */
 
 .main_section {
   display: grid;
@@ -319,8 +313,6 @@ nav {
   white-space: nowrap;
 }
 
-/* INPUT FIELDS */
-
 .form_group {
   margin-bottom: 14px;
 }
@@ -359,8 +351,6 @@ nav {
   color: #7d8388;
   opacity: 1;
 }
-
-/* PASSWORD FIELD */
 
 .password_forgot_password {
   display: flex;
@@ -401,8 +391,6 @@ nav {
   cursor: pointer;
 }
 
-/* SIGN IN BUTTON */
-
 .sign_in {
   width: 100%;
   height: 39px;
@@ -427,8 +415,6 @@ nav {
 
   cursor: pointer;
 }
-
-/* SECURITY ALERT */
 
 .account_alert {
   display: flex;
@@ -457,8 +443,6 @@ nav {
   line-height: 21px;
 }
 
-/* CREATE ACCOUNT */
-
 .create_account_section {
   display: flex;
   justify-content: space-between;
@@ -477,6 +461,7 @@ nav {
 
 .create_account {
   padding: 9px 19px;
+  margin-bottom: 60px;
 
   background: #ffffff;
   border: 1px solid var(--input_border);
@@ -490,14 +475,10 @@ nav {
   cursor: pointer;
 }
 
-/* RIGHT SECTION */
-
 .right_main_section {
   width: 100%;
   padding-top: 0;
 }
-
-/* FIDELITY CARD */
 
 .fidelity_card {
   width: 100%;
@@ -549,8 +530,6 @@ nav {
   letter-spacing: 1px;
 }
 
-/* CARD IMAGE */
-
 .card_main_section {
   display: flex;
   align-items: center;
@@ -594,8 +573,6 @@ nav {
   border-radius: 10px;
 }
 
-/* CARD BOTTOM */
-
 .card_bottom_section {
   display: flex;
   justify-content: space-between;
@@ -613,8 +590,6 @@ nav {
 .card_valid_date {
   font-size: 12px;
 }
-
-/* ONLINE CARD BENEFITS */
 
 .card_online {
   margin-top: 16px;
@@ -655,7 +630,11 @@ nav {
   line-height: 17px;
 }
 
-/* RESPONSIVE DESIGN */
+.body_nav_bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
 
 @media (max-width: 900px) {
   .main_section {

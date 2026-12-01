@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Create account</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="sign_up.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="nav">
+        <div class="nav-bar">
+          <div class="brand">
+            <div class="brand-mark">
+              <i data-lucide="settings" class="icon icon-brand"></i>
+            </div>
+            <p class="brand-name">
+              FIDELITY
+              <br />
+              <span class="brand-sub">Members</span>
+            </p>
+          </div>
+
+          <div class="nav-actions">
+            <div class="lang" role="group" aria-label="Language">
+              <button class="lang-btn is-active" type="button">FR</button>
+              <button class="lang-btn" type="button">EN</button>
+            </div>
+
+            <a class="text-link" href="index.html">Sign in</a>
+          </div>
+        </div>
+        <hr class="rule rule-nav" />
+      </nav>
+
+      <div class="hero">
+        <div class="hero-row">
+          <h1>Create your account</h1>
+
+          <p class="chip">
+            <i data-lucide="clock" class="icon icon-chip"></i>
+            Takes 2 minutes
+          </p>
+
+          <p class="chip">
+            <i data-lucide="wallet" class="icon icon-chip"></i>
+            M-Pesa, Orange, Airtel or card
+          </p>
+        </div>
+
+        <p class="hero-copy">
+          Apply for your Fidelity Card, pay, and follow it all the way to
+          collection.
+        </p>
+      </div>
+    </header>
+
+    <main class="sheet">
+      <ol class="steps">
+        <li class="step is-active">1 · Your details</li>
+        <li class="step">2 · Verify email</li>
+        <li class="step">3 · Admin review</li>
+      </ol>
+
+      <div class="layout">
+        <section class="form-column">
+          <header class="form-head">
+            <h2>Your details</h2>
+            <p>Fields marked here appear on your account, not on the card.</p>
+          </header>
+
+          <form class="form" action="#" method="post">
+            <div class="field-row">
+              <div class="field">
+                <label for="first-name">First name</label>
+                <input id="first-name" type="text" placeholder="Jane" />
+              </div>
+              <div class="field">
+                <label for="surname">Surname</label>
+                <input id="surname" type="text" placeholder="Ngwa" />
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="email">Email address</label>
+              <input id="email" type="email" placeholder="janengwa@gmail.com" />
+            </div>
+
+            <div class="field">
+              <label for="phone">Phone number</label>
+              <input id="phone" type="tel" placeholder="+243 8XX XXX XXX" />
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="country">Country of residence</label>
+                <select id="country" name="country">
+                  <option>Democratic Republic of the Congo</option>
+                  <option>Republic of the Congo</option>
+                  <option>Burundi</option>
+                  <option>Rwanda</option>
+                  <option>Uganda</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="currency">Preferred currency</label>
+                <select id="currency" name="currency">
+                  <option value="USD">USD — US dollar</option>
+                  <option value="EUR">EUR</option>
+                  <option value="GBP">GBP</option>
+                  <option value="CAD">CAD</option>
+                  <option value="AUD">AUD</option>
+                  <option value="NZD">NZD</option>
+                </select>
+                <p class="hint">Prices are set in USD and converted for you</p>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="password">Create password</label>
+              <input id="password" type="password" placeholder="••••••••••••" />
+            </div>
+
+            <div class="strength" aria-hidden="true">
+              <span class="strength-bar is-filled"></span>
+              <span class="strength-bar is-filled"></span>
+              <span class="strength-bar is-filled"></span>
+              <span class="strength-bar"></span>
+            </div>
+            <div class="strength-meta">
+              <p>Strong · add a symbol to make it very strong</p>
+              <p>12+ characters</p>
+            </div>
+
+            <div class="field">
+              <label for="confirm-password">Confirm password</label>
+              <input
+                id="confirm-password"
+                type="password"
+                placeholder="••••••••••••"
+              />
+            </div>
+
+            <label class="consent">
+              <input type="checkbox" checked />
+              <span>
+                I agree to the <a href="#">terms of use</a> and
+                <a href="#">privacy policy</a>.
+              </span>
+            </label>
+
+            <button class="btn btn-primary" type="submit">Create account</button>
+
+            <p class="signin-prompt">
+              Already have an account? <a href="index.html">Sign in</a>
+            </p>
+
+            <p class="note">
+              <i data-lucide="users-round" class="icon icon-note"></i>
+              <span>
+                Registry staff do not sign up here. Staff and admin accounts
+                are created by the super admin after credentials are checked.
+              </span>
+            </p>
+          </form>
+        </section>
+
+        <aside class="aside">
+          <article class="card">
+            <div class="card-top">
+              <div class="card-brand">
+                <i data-lucide="settings" class="icon icon-card"></i>
+                <h3>FIDELITY CARD</h3>
+              </div>
+              <p class="card-badge">STANDARD</p>
+            </div>
+
+            <div class="card-body">
+              <div class="card-photo"></div>
+              <div class="card-lines">
+                <span class="card-line card-line-long"></span>
+                <span class="card-line"></span>
+                <span class="card-line card-line-mid"></span>
+              </div>
+            </div>
+
+            <div class="card-foot">
+              <p class="card-number">•••• 817-3</p>
+              <p>Valid to 10/2028</p>
+            </div>
+          </article>
+
+          <section class="perks">
+            <h4>Your card, online</h4>
+            <ul>
+              <li>
+                <i data-lucide="check" class="icon icon-success"></i>
+                See your card and its validity
+              </li>
+              <li>
+                <i data-lucide="check" class="icon icon-success"></i>
+                Show your QR code for verification
+              </li>
+              <li>
+                <i data-lucide="check" class="icon icon-success"></i>
+                Renew, upgrade or report a lost card
+              </li>
+            </ul>
+          </section>
+        </aside>
+      </div>
+    </main>
+
+    <script>
+      lucide.createIcons();
+    </script>
+  </body>
+</html>
