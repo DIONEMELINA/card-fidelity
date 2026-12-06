@@ -1,0 +1,161 @@
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url("../fonts/inter-latin-300.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/inter-latin-400.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("../fonts/inter-latin-500.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("../fonts/inter-latin-600.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../fonts/inter-latin-700.woff2") format("woff2");
+}
+
+:root {
+  --font-family-base: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-family-mono: "SFMono-Regular", "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+
+  --font-size-2xs: 10px;
+  --font-size-xs: 11px;
+  --font-size-sm: 12px;
+  --font-size-md: 13px;
+  --font-size-lg: 16px;
+  --font-size-xl: 18px;
+  --font-size-2xl: 24px;
+  --font-size-3xl: 32px;
+  --font-size-4xl: 40px;
+
+  --font-weight-light: 300;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  --letter-spacing-tight: -0.02em;
+  --letter-spacing-wide: 0.08em;
+  --letter-spacing-wider: 0.16em;
+
+  --color-ink: #16191c;
+  --color-ink-soft: #2b3035;
+  --color-text: #1d2125;
+  --color-text-muted: #697077;
+  --color-text-subtle: #8b9197;
+  --color-text-inverse: #ffffff;
+  --color-text-inverse-muted: rgba(255, 255, 255, 0.78);
+  --color-text-inverse-faint: rgba(255, 255, 255, 0.5);
+
+  --color-brand-tile: #0f1011;
+  --color-brand-gold: #d9b979;
+
+  --color-header-top: #5c656c;
+  --color-header-middle: #6a727d;
+  --color-header-bottom: #848b93;
+  --color-page: #e1e4e8;
+  --color-page-shade: #d2d5da;
+
+  --color-surface: #ffffff;
+  --color-surface-sheet: rgba(248, 249, 250, 0.9);
+  --color-surface-soft: rgba(255, 255, 255, 0.72);
+  --color-surface-muted: #f1f2f3;
+  --color-surface-input: #ffffff;
+  --color-surface-data: #e4e5e7;
+
+  --color-border: #e3e6e9;
+  --color-border-strong: #d6dadd;
+  --color-border-dashed: #cfd3d7;
+  --color-border-focus: #1d2125;
+  --color-divider: #e8eaec;
+
+  --color-overlay-light: rgba(255, 255, 255, 0.18);
+  --color-overlay-border: rgba(255, 255, 255, 0.32);
+  --color-overlay-line: rgba(255, 255, 255, 0.24);
+
+  --color-tile-start: #9ba0a6;
+  --color-tile-end: #5b636b;
+
+  --gradient-header: linear-gradient(
+    to bottom,
+    var(--color-header-top) 0,
+    var(--color-header-middle) calc(100% - 120px),
+    var(--color-header-bottom) calc(100% - 72px),
+    #c9ccd1 calc(100% - 36px),
+    rgba(225, 228, 232, 0) 100%
+  );
+  --gradient-sheet: linear-gradient(
+    to bottom,
+    rgba(240, 241, 243, 0.62) 0,
+    rgba(246, 247, 249, 0.92) 56px,
+    rgba(246, 247, 249, 0.92) 100%
+  );
+
+  --gradient-tile:
+    linear-gradient(120deg, rgba(255, 255, 255, 0.1) 0%, rgba(255, 255, 255, 0) 40%),
+    linear-gradient(135deg, var(--color-tile-start) 0%, #79808a 45%, var(--color-tile-end) 100%);
+
+  --color-button-start: #575c63;
+  --color-button-end: #2a2e33;
+
+  --color-success: #1aa35a;
+  --color-success-text: #15803d;
+  --color-success-surface: #def7e1;
+  --color-danger: #dc2d1e;
+  --color-danger-text: #c62a1c;
+  --color-danger-surface: #ffe6e0;
+  --color-neutral-surface: #eceef0;
+  --color-check: #48a999;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-7: 28px;
+  --space-8: 32px;
+
+  --page-gutter: 30px;
+  --sheet-inset: 8px;
+  --sheet-padding: 22px;
+
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-pill: 999px;
+
+  --shadow-card: 0 1px 2px rgba(17, 20, 24, 0.04), 0 4px 14px rgba(17, 20, 24, 0.05);
+  --shadow-tile: 0 1px 2px rgba(17, 20, 24, 0.12);
+  --shadow-tile-raised: 0 14px 22px rgba(17, 20, 24, 0.22);
+  --shadow-button: 0 6px 12px rgba(17, 20, 24, 0.22);
+  --shadow-sheet: 0 -1px 0 rgba(255, 255, 255, 0.85), 0 12px 32px rgba(17, 20, 24, 0.06);
+
+  --icon-stroke-color: currentColor;
+}

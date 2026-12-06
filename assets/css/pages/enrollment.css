@@ -1,0 +1,150 @@
+.enrollment-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 215px;
+  gap: 22px;
+  margin-top: 22px;
+}
+
+.enrollment-layout__details {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.enrollment-layout__capture {
+  display: flex;
+  flex-direction: column;
+}
+
+.camera-panel {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  height: 182px;
+  padding: 14px;
+  border-radius: var(--radius-sm);
+  background: var(--gradient-tile);
+  color: var(--color-text-inverse);
+  box-shadow: var(--shadow-tile);
+}
+
+.camera-panel__icon {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+}
+
+.camera-panel__status {
+  position: absolute;
+  top: 19px;
+  right: 14px;
+  font-size: var(--font-size-sm);
+}
+
+.camera-panel__guide {
+  width: 66px;
+  height: 86px;
+  margin-bottom: 21px;
+  border: 1px dashed rgba(255, 255, 255, 0.85);
+  border-radius: 50%;
+}
+
+.camera-panel__hint {
+  font-size: var(--font-size-sm);
+}
+
+.enrollment-layout__capture .button--block {
+  margin-top: 12px;
+}
+
+.signature-pad {
+  margin-top: 13px;
+}
+
+.signature-pad__label {
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+}
+
+.signature-pad__area {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  height: 73px;
+  margin-top: 6px;
+  padding: 0 10px 9px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background: rgba(255, 255, 255, 0.6);
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+}
+
+.signature-pad__line {
+  height: 1px;
+  margin-bottom: 4px;
+  background: var(--color-border-strong);
+}
+
+.tier-section {
+  margin-top: 33px;
+}
+
+.tier-section__header {
+  align-items: flex-end;
+}
+
+.tier-section__currency {
+  width: 171px;
+}
+
+.tier-section__options {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 15px;
+  margin-top: 21px;
+}
+
+.tier-section__options .portal-tile {
+  min-height: 134px;
+}
+
+.enrollment-actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 28px;
+}
+
+.enrollment-actions .button {
+  height: 32px;
+}
+
+@media (max-width: 1100px) {
+  .enrollment-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .enrollment-layout__capture {
+    max-width: 320px;
+  }
+
+  .enrollment-layout .form-grid--seven {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  .enrollment-layout .form-grid--seven,
+  .tier-section__options {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .tier-section__header,
+  .enrollment-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}

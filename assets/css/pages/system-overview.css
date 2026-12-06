@@ -1,0 +1,182 @@
+.document-page {
+  min-height: 100vh;
+  padding: 37px 43px 48px;
+  background: var(--color-surface);
+}
+
+.document-page__title {
+  color: var(--color-ink);
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-semibold);
+  line-height: 24px;
+}
+
+.document-page__lead {
+  margin-top: 5px;
+  color: var(--color-ink-soft);
+  font-size: var(--font-size-sm);
+}
+
+.document-page__note {
+  max-width: 1500px;
+  margin-top: 21px;
+  color: var(--color-ink-soft);
+  font-size: var(--font-size-sm);
+  line-height: 16px;
+}
+
+.flow-diagram {
+  margin-top: 25px;
+  overflow-x: auto;
+}
+
+.flow-diagram__canvas {
+  position: relative;
+  display: grid;
+  grid-template-columns: 84px repeat(8, 134px);
+  grid-template-rows: repeat(4, 113px);
+  column-gap: 43px;
+  width: 1501px;
+}
+
+.flow-diagram__lane {
+  grid-column: 1 / -1;
+  padding: 10px 10px;
+  border-bottom: 1px solid #e6e6e6;
+  background: #f5f5f5;
+}
+
+.flow-diagram__lane--frontend {
+  grid-row: 1;
+}
+
+.flow-diagram__lane--backend {
+  grid-row: 2;
+  background: #f8f8f8;
+}
+
+.flow-diagram__lane--external {
+  grid-row: 3;
+}
+
+.flow-diagram__lane--data {
+  grid-row: 4;
+  border-bottom: 0;
+  background: #f8f8f8;
+}
+
+.flow-diagram__lane-title {
+  color: var(--color-ink-soft);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-bold);
+  letter-spacing: var(--letter-spacing-wide);
+  line-height: 13px;
+}
+
+.flow-diagram__lane-text {
+  width: 90px;
+  color: var(--color-ink-soft);
+  font-size: var(--font-size-sm);
+  line-height: 12px;
+}
+
+.flow-diagram__step {
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  align-self: center;
+  height: 59px;
+  padding: 4px 8px;
+  border: 1px solid #b9b9b9;
+  border-radius: 5px;
+  background: var(--color-surface);
+  color: var(--color-ink);
+  font-size: var(--font-size-sm);
+  line-height: 13px;
+  text-align: center;
+  grid-row: 1;
+}
+
+.flow-diagram__step-title {
+  font-size: inherit;
+  font-weight: var(--font-weight-bold);
+}
+
+.flow-diagram__step--server {
+  grid-row: 2;
+  border-color: #0d0d0d;
+  background: #0d0d0d;
+  color: var(--color-text-inverse);
+}
+
+.flow-diagram__step--external {
+  grid-row: 3;
+  border: 1px dashed #8a8a8a;
+}
+
+.flow-diagram__step--data {
+  grid-row: 4;
+  border-color: #c9c9c9;
+  background: #e4e4e4;
+}
+
+.flow-diagram__step--column-1 {
+  grid-column: 2;
+}
+
+.flow-diagram__step--column-2 {
+  grid-column: 3;
+}
+
+.flow-diagram__step--column-3 {
+  grid-column: 4;
+}
+
+.flow-diagram__step--column-4 {
+  grid-column: 5;
+}
+
+.flow-diagram__step--column-5 {
+  grid-column: 6;
+}
+
+.flow-diagram__step--column-6 {
+  grid-column: 7;
+}
+
+.flow-diagram__step--column-7 {
+  grid-column: 8;
+}
+
+.flow-diagram__step--column-8 {
+  grid-column: 9;
+}
+
+.flow-diagram__connectors {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  pointer-events: none;
+  fill: none;
+  stroke: #575757;
+  stroke-width: 1;
+}
+
+.flow-diagram__arrowhead {
+  fill: #575757;
+  stroke: none;
+}
+
+.flow-diagram__label {
+  fill: var(--color-ink-soft);
+  stroke: none;
+  font-size: var(--font-size-sm);
+}
+
+.flow-diagram__label--end {
+  text-anchor: end;
+}

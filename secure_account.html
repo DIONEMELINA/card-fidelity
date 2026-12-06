@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Secure your account · Fidelity</title>
+    <link rel="icon" href="assets/icons/fidelity-mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="assets/css/tokens.css" />
+    <link rel="stylesheet" href="assets/css/icons.css" />
+    <link rel="stylesheet" href="assets/css/base.css" />
+    <link rel="stylesheet" href="assets/css/components.css" />
+    <link rel="stylesheet" href="assets/css/layout.css" />
+  </head>
+  <body>
+    <header class="page-header">
+      <div class="site-bar">
+        <a class="brand" href="index.html">
+          <span class="brand-mark"><span class="icon icon--fidelity-sun" aria-hidden="true"></span></span>
+          <span class="brand__name">
+            <span class="brand__wordmark">FIDELITY</span>
+            <span>Members</span>
+          </span>
+        </a>
+        <div class="site-bar__actions">
+          <div class="lang-switch" role="group" aria-label="Language">
+            <button class="lang-switch__option lang-switch__option--active" type="button">FR</button>
+            <button class="lang-switch__option" type="button">EN</button>
+          </div>
+          <a class="text-link text-link--inverse" href="#">Help</a>
+        </div>
+      </div>
+
+      <div class="page-hero">
+        <div>
+          <div class="page-hero__heading">
+            <h1 class="page-hero__title">Secure your account</h1>
+            <span class="chip"><span class="icon icon--shield" aria-hidden="true"></span>Recommended</span>
+            <span class="chip"><span class="chip__dot" aria-hidden="true"></span>Optional</span>
+          </div>
+          <p class="page-hero__lead">Add a PIN as a second step after your password. No app needed.</p>
+        </div>
+      </div>
+    </header>
+
+    <main class="page-sheet">
+      <div class="auth-layout">
+        <section class="auth-layout__main" aria-labelledby="pin-title">
+          <header class="auth-panel__header">
+            <h2 class="auth-panel__title" id="pin-title">Create a 6-digit PIN</h2>
+            <p class="auth-panel__lead">You will enter it after your password each time you sign in.</p>
+          </header>
+
+          <form class="auth-panel__form" action="member_dashboard.html" method="get">
+            <div class="auth-panel__narrow auth-panel__form">
+              <fieldset class="form-field">
+                <legend class="form-field__label form-field__legend">Create PIN</legend>
+                <div class="pin-input">
+                  <input class="pin-input__cell pin-input__cell--filled" type="password" inputmode="numeric" maxlength="1" autocomplete="new-password" value="1" aria-label="New PIN digit 1" />
+                  <input class="pin-input__cell pin-input__cell--filled" type="password" inputmode="numeric" maxlength="1" autocomplete="new-password" value="2" aria-label="New PIN digit 2" />
+                  <input class="pin-input__cell pin-input__cell--current" type="password" inputmode="numeric" maxlength="1" autocomplete="new-password" aria-label="New PIN digit 3" />
+                  <input class="pin-input__cell" type="password" inputmode="numeric" maxlength="1" autocomplete="new-password" aria-label="New PIN digit 4" />
+                  <input class="pin-input__cell" type="password" inputmode="numeric" maxlength="1" autocomplete="new-password" aria-label="New PIN digit 5" />
+                  <input class="pin-input__cell" type="password" inputmode="numeric" maxlength="1" autocomplete="new-password" aria-label="New PIN digit 6" />
+                </div>
+              </fieldset>
+
+              <fieldset class="form-field">
+                <legend class="form-field__label form-field__legend">Confirm PIN</legend>
+                <div class="pin-input">
+                  <input class="pin-input__cell" type="password" inputmode="numeric" maxlength="1" autocomplete="new-password" aria-label="Confirm PIN digit 1" />
+                  <input class="pin-input__cell" type="password" inputmode="numeric" maxlength="1" autocomplete="new-password" aria-label="Confirm PIN digit 2" />
+                  <input class="pin-input__cell" type="password" inputmode="numeric" maxlength="1" autocomplete="new-password" aria-label="Confirm PIN digit 3" />
+                  <input class="pin-input__cell" type="password" inputmode="numeric" maxlength="1" autocomplete="new-password" aria-label="Confirm PIN digit 4" />
+                  <input class="pin-input__cell" type="password" inputmode="numeric" maxlength="1" autocomplete="new-password" aria-label="Confirm PIN digit 5" />
+                  <input class="pin-input__cell" type="password" inputmode="numeric" maxlength="1" autocomplete="new-password" aria-label="Confirm PIN digit 6" />
+                </div>
+              </fieldset>
+
+              <p class="auth-panel__note">Avoid repeated or sequential digits (111111, 123456) and your date of birth.</p>
+            </div>
+
+            <button class="button button--primary button--block" type="submit">Set PIN and continue</button>
+            <a class="button button--secondary button--block" href="member_dashboard.html">Skip for now</a>
+
+            <p class="auth-panel__narrow auth-panel__note auth-panel__note--center">If you skip, we’ll remind you on your dashboard.</p>
+          </form>
+        </section>
+
+        <aside class="auth-layout__aside">
+          <article class="fidelity-card" aria-label="Fidelity Card Premium preview">
+            <div class="fidelity-card__top">
+              <p class="fidelity-card__brand"><span class="icon icon--fidelity-sun" aria-hidden="true"></span>FIDELITY CARD</p>
+              <p class="fidelity-card__tier">PREMIUM</p>
+            </div>
+            <div class="fidelity-card__holder" aria-hidden="true">
+              <span class="fidelity-card__photo"></span>
+              <span class="fidelity-card__lines">
+                <span class="fidelity-card__line fidelity-card__line--primary"></span>
+                <span class="fidelity-card__line"></span>
+                <span class="fidelity-card__line fidelity-card__line--secondary"></span>
+              </span>
+            </div>
+            <div class="fidelity-card__bottom">
+              <p class="fidelity-card__number">•••• 817-3</p>
+              <p class="fidelity-card__validity">Valid to 10/2028</p>
+            </div>
+          </article>
+
+          <section class="info-panel">
+            <h3 class="info-panel__title">Why add a PIN</h3>
+            <ul class="checklist">
+              <li class="checklist__item"><span class="icon icon--check" aria-hidden="true"></span>Stops anyone who learns your password</li>
+              <li class="checklist__item"><span class="icon icon--check" aria-hidden="true"></span>Locks after 3 wrong attempts</li>
+              <li class="checklist__item"><span class="icon icon--check" aria-hidden="true"></span>Reset anytime by email</li>
+            </ul>
+          </section>
+        </aside>
+      </div>
+    </main>
+  </body>
+</html>

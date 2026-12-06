@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin overview · Fidelity</title>
+    <link rel="icon" href="assets/icons/fidelity-mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="assets/css/tokens.css" />
+    <link rel="stylesheet" href="assets/css/icons.css" />
+    <link rel="stylesheet" href="assets/css/base.css" />
+    <link rel="stylesheet" href="assets/css/components.css" />
+    <link rel="stylesheet" href="assets/css/layout.css" />
+    <link rel="stylesheet" href="assets/css/console.css" />
+  </head>
+  <body>
+    <header class="page-header">
+      <nav class="console-nav" aria-label="Primary">
+        <div class="console-nav__links">
+          <a class="console-nav__link console-nav__link--active" href="admin_overview.html" aria-current="page"><span class="icon icon--home" aria-hidden="true"></span>Overview</a>
+          <a class="console-nav__link" href="#"><span class="icon icon--list" aria-hidden="true"></span>Applications</a>
+          <a class="console-nav__link" href="#"><span class="icon icon--wallet" aria-hidden="true"></span>Payments</a>
+          <a class="console-nav__link" href="#"><span class="icon icon--card" aria-hidden="true"></span>Cards</a>
+          <a class="console-nav__link" href="create_staff_account.html"><span class="icon icon--users" aria-hidden="true"></span>Staff</a>
+          <a class="console-nav__link" href="#"><span class="icon icon--globe" aria-hidden="true"></span>Currencies</a>
+          <a class="console-nav__link" href="#"><span class="icon icon--file" aria-hidden="true"></span>Audit log</a>
+          <a class="console-nav__link" href="#"><span class="icon icon--settings" aria-hidden="true"></span>Settings</a>
+        </div>
+        <div class="console-nav__user">
+          <button class="console-nav__bell" type="button" aria-label="Notifications"><span class="icon icon--bell" aria-hidden="true"></span></button>
+          <span class="avatar avatar--md" aria-hidden="true">BT</span>
+          <p class="console-nav__identity">
+            <span class="console-nav__name">Eng. Bobgah Terence</span>
+            <span class="console-nav__role">Super admin · All offices</span>
+          </p>
+        </div>
+      </nav>
+
+      <div class="console-hero">
+        <div class="console-hero__heading">
+          <span class="brand-mark brand-mark--lg"><span class="icon icon--fidelity-sun" aria-hidden="true"></span></span>
+          <h1 class="console-hero__title">Fidelity Registry</h1>
+          <span class="chip"><span class="chip__dot" aria-hidden="true"></span>All offices</span>
+          <span class="chip"><span class="icon icon--renew" aria-hidden="true"></span>Rates updated today 08:00</span>
+        </div>
+        <div class="console-hero__actions">
+          <button class="button button--icon" type="button" aria-label="Search"><span class="icon icon--search" aria-hidden="true"></span></button>
+          <a class="button button--primary" href="create_staff_account.html">Create staff account</a>
+        </div>
+      </div>
+
+      <div class="stat-grid">
+        <section class="stat">
+          <h2 class="stat__label">Cardholders</h2>
+          <p class="stat__value">5,206</p>
+          <dl class="stat__rows">
+            <div class="stat__row"><dt>Active cards</dt><dd class="stat__row-value">4,812</dd></div>
+            <div class="stat__row"><dt>Expiring in 30 days</dt><dd class="stat__row-value">58</dd></div>
+          </dl>
+        </section>
+        <section class="stat">
+          <h2 class="stat__label">Pending approvals (40%)</h2>
+          <p class="stat__value">10</p>
+          <dl class="stat__rows">
+            <div class="stat__row"><dt>Oldest waiting</dt><dd class="stat__row-value">3 hours</dd></div>
+          </dl>
+          <div class="dot-meter" role="img" aria-label="40% pending"><span class="dot-meter__dot"></span><span class="dot-meter__dot dot-meter__dot--lg"></span><span class="dot-meter__dot"></span><span class="dot-meter__dot dot-meter__dot--lg"></span><span class="dot-meter__dot"></span><span class="dot-meter__dot"></span><span class="dot-meter__dot dot-meter__dot--lg"></span><span class="dot-meter__dot dot-meter__dot--lg"></span><span class="dot-meter__dot dot-meter__dot--lg"></span><span class="dot-meter__dot"></span><span class="dot-meter__dot dot-meter__dot--empty"></span><span class="dot-meter__dot dot-meter__dot--empty"></span><span class="dot-meter__dot dot-meter__dot--empty"></span><span class="dot-meter__dot dot-meter__dot--empty"></span><span class="dot-meter__dot dot-meter__dot--empty"></span><span class="dot-meter__dot dot-meter__dot--empty"></span><span class="dot-meter__dot dot-meter__dot--empty"></span><span class="dot-meter__dot dot-meter__dot--empty"></span><span class="dot-meter__dot dot-meter__dot--empty"></span><span class="dot-meter__dot dot-meter__dot--empty"></span><span class="dot-meter__dot dot-meter__dot--empty"></span><span class="dot-meter__dot dot-meter__dot--empty"></span><span class="dot-meter__dot dot-meter__dot--empty"></span><span class="dot-meter__dot dot-meter__dot--empty"></span><span class="dot-meter__dot dot-meter__dot--empty"></span></div>
+        </section>
+        <section class="stat">
+          <h2 class="stat__label">Revenue this month</h2>
+          <p class="stat__value">$4,740<span class="amount__cents">.00</span></p>
+          <dl class="stat__rows">
+            <div class="stat__row"><dt>Mobile money</dt><dd class="stat__row-value">$3,930.00</dd></div>
+            <div class="stat__row"><dt>Cash and card</dt><dd class="stat__row-value">$810.00</dd></div>
+          </dl>
+        </section>
+        <section class="stat">
+          <h2 class="stat__label">Net contribution</h2>
+          <p class="stat__value">$3,624<span class="amount__cents">.00</span></p>
+        </section>
+      </div>
+    </header>
+
+    <main class="page-sheet console-sheet">
+      <div class="tab-bar">
+        <nav class="tab-bar__tabs" aria-label="Registry sections">
+            <a class="tab-bar__tab tab-bar__tab--active" href="#" aria-current="page">Card tiers</a>
+            <a class="tab-bar__tab" href="#">Offices</a>
+        </nav>
+        <div class="toolbar">
+            <a class="toolbar__action" href="#"><span class="icon icon--pencil" aria-hidden="true"></span>Edit tiers</a>
+            <a class="toolbar__action" href="#"><span class="icon icon--renew" aria-hidden="true"></span>Update rates</a>
+            <span class="toolbar__divider" aria-hidden="true"></span>
+            <a class="toolbar__action" href="#"><span class="icon icon--download" aria-hidden="true"></span>Export</a>
+            <a class="toolbar__action" href="#"><span class="icon icon--file" aria-hidden="true"></span>Audit log</a>
+            <a class="toolbar__action" href="#"><span class="icon icon--file" aria-hidden="true"></span>Statement</a>
+        </div>
+      </div>
+
+      <section class="console-sheet__section" aria-label="Card tiers">
+        <div class="tile-grid">
+        <article class="portal-tile portal-tile--raised">
+          <div class="portal-tile__head">
+            <span class="portal-tile__icon portal-tile__icon--brand"><span class="icon icon--fidelity-sun" aria-hidden="true"></span></span>
+            <span class="portal-tile__meta portal-tile__meta--spaced">315 issued</span>
+          </div>
+          <p class="portal-tile__label">Standard · $5</p>
+          <p class="portal-tile__value">$1,575<span class="amount__cents">.00</span></p>
+        </article>
+        <article class="portal-tile">
+          <div class="portal-tile__head">
+            <span class="portal-tile__icon portal-tile__icon--brand"><span class="icon icon--fidelity-sun" aria-hidden="true"></span></span>
+            <span class="portal-tile__meta portal-tile__meta--spaced">154 issued</span>
+          </div>
+          <p class="portal-tile__label">Gold · $10</p>
+          <p class="portal-tile__value">$1,540<span class="amount__cents">.00</span></p>
+        </article>
+        <article class="portal-tile">
+          <div class="portal-tile__head">
+            <span class="portal-tile__icon portal-tile__icon--brand"><span class="icon icon--fidelity-sun" aria-hidden="true"></span></span>
+            <span class="portal-tile__meta portal-tile__meta--spaced">65 issued</span>
+          </div>
+          <p class="portal-tile__label">Premium · $25</p>
+          <p class="portal-tile__value">$1,625<span class="amount__cents">.00</span></p>
+        </article>
+        <a class="add-tile" href="#"><span class="icon icon--plus" aria-hidden="true"></span>Add tier</a>
+        </div>
+      </section>
+
+      <section class="console-sheet__section" aria-labelledby="currencies-title">
+        <div class="section-heading">
+          <div>
+            <h2 class="section-heading__title section-heading__title--lg" id="currencies-title">Currencies</h2>
+            <p class="section-heading__lead">Payments by currency this month, converted to USD for reporting.</p>
+          </div>
+          <a class="button button--primary" href="#">View all</a>
+        </div>
+        <div class="record-row record-row--compact">
+          <article class="record-card record-card--metric">
+            <header class="record-card__head">
+              <span class="avatar avatar--code" aria-hidden="true">USD</span>
+              <h3 class="record-card__title">US dollar</h3>
+              <span class="status-badge status-badge--success"><span class="icon icon--arrow-up" aria-hidden="true"></span>12.4%</span>
+            </header>
+            <div class="record-card__split">
+              <div>
+                <p class="record-card__value">412</p>
+                <p class="record-card__meta">3,081.00 USD</p>
+              </div>
+              <svg class="sparkline sparkline--rising" viewBox="0 0 90 40" aria-hidden="true"><polyline points="0,36 10,30 18,34 28,22 36,30 46,20 54,26 64,14 72,22 82,10 88,2" /><circle class="sparkline__end" cx="88" cy="2" r="2" /></svg>
+            </div>
+          </article>
+          <article class="record-card record-card--metric">
+            <header class="record-card__head">
+              <span class="avatar avatar--code" aria-hidden="true">CDF</span>
+              <h3 class="record-card__title">Congolese franc</h3>
+              <span class="status-badge status-badge--success"><span class="icon icon--arrow-up" aria-hidden="true"></span>8.1%</span>
+            </header>
+            <div class="record-card__split">
+              <div>
+                <p class="record-card__value">168</p>
+                <p class="record-card__meta">1,256.00 USD</p>
+              </div>
+              <svg class="sparkline sparkline--rising" viewBox="0 0 90 40" aria-hidden="true"><polyline points="0,38 10,32 18,36 28,26 36,32 46,22 56,28 66,18 76,14 88,4" /><circle class="sparkline__end" cx="88" cy="4" r="2" /></svg>
+            </div>
+          </article>
+          <article class="record-card record-card--metric">
+            <header class="record-card__head">
+              <span class="avatar avatar--code" aria-hidden="true">XAF</span>
+              <h3 class="record-card__title">CFA franc</h3>
+              <span class="status-badge status-badge--danger"><span class="icon icon--arrow-down" aria-hidden="true"></span>2.0%</span>
+            </header>
+            <div class="record-card__split">
+              <div>
+                <p class="record-card__value">9</p>
+                <p class="record-card__meta">118.00 USD</p>
+              </div>
+              <svg class="sparkline sparkline--falling" viewBox="0 0 90 40" aria-hidden="true"><polyline points="0,4 8,14 16,8 24,22 32,14 42,28 50,22 60,32 70,26 80,36 88,40" /><circle class="sparkline__end" cx="88" cy="40" r="2" /></svg>
+            </div>
+          </article>
+          <article class="record-card record-card--metric">
+            <header class="record-card__head">
+              <span class="avatar avatar--code" aria-hidden="true">EUR</span>
+              <h3 class="record-card__title">Euro</h3>
+              <span class="status-badge status-badge--success"><span class="icon icon--arrow-up" aria-hidden="true"></span>4.5%</span>
+            </header>
+            <div class="record-card__split">
+              <div>
+                <p class="record-card__value">6</p>
+                <p class="record-card__meta">160.00 USD</p>
+              </div>
+              <svg class="sparkline sparkline--rising" viewBox="0 0 90 40" aria-hidden="true"><polyline points="0,38 10,30 18,36 28,24 36,32 46,20 54,30 64,18 72,26 82,12 88,4" /><circle class="sparkline__end" cx="88" cy="4" r="2" /></svg>
+            </div>
+          </article>
+          <article class="record-card record-card--metric">
+            <header class="record-card__head">
+              <span class="avatar avatar--code" aria-hidden="true">GBP</span>
+              <h3 class="record-card__title">Pound sterling</h3>
+              <span class="status-badge status-badge--success"><span class="icon icon--arrow-up" aria-hidden="true"></span>1.2%</span>
+            </header>
+            <div class="record-card__split">
+              <div>
+                <p class="record-card__value">3</p>
+                <p class="record-card__meta">125.00 USD</p>
+              </div>
+              <svg class="sparkline sparkline--rising" viewBox="0 0 90 40" aria-hidden="true"><polyline points="0,22 8,38 18,30 26,14 36,26 46,24 56,26 66,16 76,14 88,2" /><circle class="sparkline__end" cx="88" cy="2" r="2" /></svg>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

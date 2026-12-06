@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Awaiting verification · Fidelity</title>
+    <link rel="icon" href="assets/icons/fidelity-mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="assets/css/tokens.css" />
+    <link rel="stylesheet" href="assets/css/icons.css" />
+    <link rel="stylesheet" href="assets/css/base.css" />
+    <link rel="stylesheet" href="assets/css/components.css" />
+    <link rel="stylesheet" href="assets/css/layout.css" />
+  </head>
+  <body>
+    <header class="page-header">
+      <div class="site-bar">
+        <a class="brand" href="index.html">
+          <span class="brand-mark"><span class="icon icon--fidelity-sun" aria-hidden="true"></span></span>
+          <span class="brand__name">
+            <span class="brand__wordmark">FIDELITY</span>
+            <span>Members</span>
+          </span>
+        </a>
+        <div class="site-bar__actions">
+          <div class="lang-switch" role="group" aria-label="Language">
+            <button class="lang-switch__option lang-switch__option--active" type="button">FR</button>
+            <button class="lang-switch__option" type="button">EN</button>
+          </div>
+          <a class="text-link text-link--inverse" href="index.html">Sign in</a>
+        </div>
+      </div>
+
+      <div class="page-hero">
+        <div>
+          <div class="page-hero__heading">
+            <h1 class="page-hero__title">Awaiting verification</h1>
+            <span class="chip"><span class="icon icon--check" aria-hidden="true"></span>Email verified</span>
+            <span class="chip"><span class="chip__dot" aria-hidden="true"></span>Step 3 of 3</span>
+          </div>
+          <p class="page-hero__lead">Your request is with the registry administrators.</p>
+        </div>
+      </div>
+    </header>
+
+    <main class="page-sheet">
+      <div class="auth-layout">
+        <ol class="step-progress auth-layout__steps" aria-label="Registration progress">
+          <li class="step-progress__step step-progress__step--complete">1 · Your details</li>
+          <li class="step-progress__step step-progress__step--complete">2 · Verify email</li>
+          <li class="step-progress__step step-progress__step--current" aria-current="step">3 · Admin review</li>
+        </ol>
+
+        <section class="auth-layout__main" aria-labelledby="request-title">
+          <header class="auth-panel__header">
+            <h2 class="auth-panel__title" id="request-title">Request submitted</h2>
+            <p class="auth-panel__lead">You can’t sign in until an administrator approves your account.</p>
+          </header>
+
+          <div class="auth-panel__narrow auth-panel__form">
+            <dl class="detail-list">
+              <div class="detail-list__row">
+                <dt class="detail-list__term">Reference</dt>
+                <dd class="detail-list__value detail-list__value--mono">REQ-000042</dd>
+              </div>
+              <div class="detail-list__row">
+                <dt class="detail-list__term">Name</dt>
+                <dd class="detail-list__value">Jane Ngwa</dd>
+              </div>
+              <div class="detail-list__row">
+                <dt class="detail-list__term">Email</dt>
+                <dd class="detail-list__value">jane.ngwa@mail.com</dd>
+              </div>
+              <div class="detail-list__row">
+                <dt class="detail-list__term">Country</dt>
+                <dd class="detail-list__value">Democratic Republic of Congo</dd>
+              </div>
+              <div class="detail-list__row">
+                <dt class="detail-list__term">Submitted</dt>
+                <dd class="detail-list__value">23 Oct 2026, 14:05</dd>
+              </div>
+            </dl>
+
+            <ol class="status-timeline">
+              <li class="status-timeline__item status-timeline__item--done">
+                <p class="status-timeline__title">Request submitted <span class="status-badge status-badge--success"><span class="icon icon--arrow-up" aria-hidden="true"></span>Done</span></p>
+                <p class="status-timeline__text">Your email address is confirmed.</p>
+              </li>
+              <li class="status-timeline__item status-timeline__item--current" aria-current="step">
+                <p class="status-timeline__title">Administrator review <span class="status-badge status-badge--neutral">In progress</span></p>
+                <p class="status-timeline__text">An administrator checks your details and approves your account.</p>
+              </li>
+              <li class="status-timeline__item status-timeline__item--pending">
+                <p class="status-timeline__title">Sign in and secure your account</p>
+                <p class="status-timeline__text">You get an email, sign in, then add a PIN if you wish.</p>
+              </li>
+            </ol>
+
+            <p class="notice">
+              <span class="icon icon--bell" aria-hidden="true"></span>
+              <span>We’ll email you at jane.ngwa@mail.com as soon as an administrator approves your account.</span>
+            </p>
+
+            <div class="auth-panel__actions">
+              <a class="button button--primary" href="index.html">Back to sign in</a>
+              <a class="button button--secondary" href="#">Contact the registry</a>
+            </div>
+          </div>
+        </section>
+
+        <aside class="auth-layout__aside">
+          <article class="fidelity-card" aria-label="Fidelity Card Standard preview">
+            <div class="fidelity-card__top">
+              <p class="fidelity-card__brand"><span class="icon icon--fidelity-sun" aria-hidden="true"></span>FIDELITY CARD</p>
+              <p class="fidelity-card__tier">STANDARD</p>
+            </div>
+            <div class="fidelity-card__holder" aria-hidden="true">
+              <span class="fidelity-card__photo"></span>
+              <span class="fidelity-card__lines">
+                <span class="fidelity-card__line fidelity-card__line--primary"></span>
+                <span class="fidelity-card__line"></span>
+                <span class="fidelity-card__line fidelity-card__line--secondary"></span>
+              </span>
+            </div>
+            <div class="fidelity-card__bottom">
+              <p class="fidelity-card__number">•••• 817-3</p>
+              <p class="fidelity-card__validity">Valid to 10/2028</p>
+            </div>
+          </article>
+
+          <section class="info-panel">
+            <h3 class="info-panel__title">While you wait</h3>
+            <ul class="checklist">
+              <li class="checklist__item"><span class="icon icon--check" aria-hidden="true"></span>Check your email for the approval message</li>
+              <li class="checklist__item"><span class="icon icon--check" aria-hidden="true"></span>Keep your national ID ready for collection</li>
+              <li class="checklist__item"><span class="icon icon--check" aria-hidden="true"></span>Choose your tier: Standard, Gold or Premium</li>
+            </ul>
+          </section>
+        </aside>
+      </div>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Officer dashboard · Fidelity</title>
+    <link rel="icon" href="assets/icons/fidelity-mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="assets/css/tokens.css" />
+    <link rel="stylesheet" href="assets/css/icons.css" />
+    <link rel="stylesheet" href="assets/css/base.css" />
+    <link rel="stylesheet" href="assets/css/components.css" />
+    <link rel="stylesheet" href="assets/css/layout.css" />
+    <link rel="stylesheet" href="assets/css/console.css" />
+  </head>
+  <body>
+    <header class="page-header">
+      <nav class="console-nav" aria-label="Primary">
+        <div class="console-nav__links">
+          <a class="console-nav__link console-nav__link--active" href="officer_dashboard.html" aria-current="page"><span class="icon icon--home" aria-hidden="true"></span>Dashboard</a>
+          <a class="console-nav__link" href="new_enrollment.html"><span class="icon icon--list" aria-hidden="true"></span>Enrollments</a>
+          <a class="console-nav__link" href="#"><span class="icon icon--check" aria-hidden="true"></span>Approvals</a>
+          <a class="console-nav__link" href="#"><span class="icon icon--card" aria-hidden="true"></span>Cards</a>
+          <a class="console-nav__link" href="verify_card_mobile.html"><span class="icon icon--scan" aria-hidden="true"></span>Verify</a>
+          <a class="console-nav__link" href="#"><span class="icon icon--help" aria-hidden="true"></span>Help</a>
+        </div>
+        <div class="console-nav__user">
+          <button class="console-nav__bell" type="button" aria-label="Notifications"><span class="icon icon--bell" aria-hidden="true"></span></button>
+          <span class="avatar avatar--md" aria-hidden="true">ME</span>
+          <p class="console-nav__identity">
+            <span class="console-nav__name">Mary Ekane</span>
+            <span class="console-nav__role">Enrollment officer · Office 01</span>
+          </p>
+        </div>
+      </nav>
+
+      <div class="console-hero">
+        <div class="console-hero__heading">
+          <span class="brand-mark brand-mark--lg"><span class="icon icon--fidelity-sun" aria-hidden="true"></span></span>
+          <h1 class="console-hero__title">Registry Office 01</h1>
+          <span class="chip"><span class="chip__dot" aria-hidden="true"></span>On shift since 08:00</span>
+          <span class="chip"><span class="icon icon--file" aria-hidden="true"></span>Supervisor notice 2 hours ago</span>
+        </div>
+        <div class="console-hero__actions">
+          <button class="button button--icon" type="button" aria-label="Search"><span class="icon icon--search" aria-hidden="true"></span></button>
+          <a class="button button--primary" href="new_enrollment.html">New enrollment</a>
+        </div>
+      </div>
+
+      <div class="stat-grid">
+        <section class="stat">
+          <h2 class="stat__label">Enrolled today</h2>
+          <p class="stat__value">12</p>
+          <dl class="stat__rows">
+            <div class="stat__row"><dt>Paid</dt><dd class="stat__row-value">10</dd></div>
+            <div class="stat__row"><dt>Awaiting payment</dt><dd class="stat__row-value">2</dd></div>
+          </dl>
+        </section>
+        <section class="stat">
+          <h2 class="stat__label">Daily target (80%)</h2>
+          <p class="stat__value">12 / 15</p>
+          <dl class="stat__rows">
+            <div class="stat__row"><dt>Cards to go</dt><dd class="stat__row-value">3</dd></div>
+          </dl>
+          <div class="dot-meter" role="img" aria-label="12 of 15 cards, 80%"><span class="dot-meter__dot"></span><span class="dot-meter__dot dot-meter__dot--lg"></span><span class="dot-meter__dot"></span><span class="dot-meter__dot dot-meter__dot--lg"></span><span class="dot-meter__dot"></span><span class="dot-meter__dot"></span><span class="dot-meter__dot dot-meter__dot--lg"></span><span class="dot-meter__dot dot-meter__dot--lg"></span><span class="dot-meter__dot dot-meter__dot--lg"></span><span class="dot-meter__dot"></span><span class="dot-meter__dot dot-meter__dot--lg"></span><span class="dot-meter__dot dot-meter__dot--lg"></span><span class="dot-meter__dot"></span><span class="dot-meter__dot"></span><span class="dot-meter__dot dot-meter__dot--lg"></span><span class="dot-meter__dot"></span><span class="dot-meter__dot dot-meter__dot--lg"></span><span class="dot-meter__dot"></span><span class="dot-meter__dot dot-meter__dot--lg"></span><span class="dot-meter__dot dot-meter__dot--lg"></span><span class="dot-meter__dot dot-meter__dot--empty"></span><span class="dot-meter__dot dot-meter__dot--empty"></span><span class="dot-meter__dot dot-meter__dot--empty"></span><span class="dot-meter__dot dot-meter__dot--empty"></span><span class="dot-meter__dot dot-meter__dot--empty"></span></div>
+        </section>
+        <section class="stat">
+          <h2 class="stat__label">Collected today</h2>
+          <p class="stat__value">$102<span class="amount__cents">.00</span></p>
+          <dl class="stat__rows">
+            <div class="stat__row"><dt>Mobile money</dt><dd class="stat__row-value">$68.00</dd></div>
+            <div class="stat__row"><dt>Cash</dt><dd class="stat__row-value">$34.00</dd></div>
+          </dl>
+        </section>
+        <section class="stat">
+          <h2 class="stat__label">Ready for collection</h2>
+          <p class="stat__value">6</p>
+        </section>
+      </div>
+    </header>
+
+    <main class="page-sheet console-sheet">
+      <div class="tab-bar">
+        <nav class="tab-bar__tabs" aria-label="Sections">
+            <a class="tab-bar__tab tab-bar__tab--active" href="#" aria-current="page">My queue</a>
+            <a class="tab-bar__tab" href="#">All applications</a>
+        </nav>
+        <div class="toolbar">
+            <a class="toolbar__action" href="new_enrollment.html"><span class="icon icon--plus" aria-hidden="true"></span>New enrollment</a>
+            <a class="toolbar__action" href="#"><span class="icon icon--search" aria-hidden="true"></span>Find record</a>
+            <span class="toolbar__divider" aria-hidden="true"></span>
+            <a class="toolbar__action" href="verify_card_mobile.html"><span class="icon icon--scan" aria-hidden="true"></span>Verify card</a>
+            <a class="toolbar__action" href="#"><span class="icon icon--renew" aria-hidden="true"></span>Renew</a>
+            <a class="toolbar__action" href="#"><span class="icon icon--shield" aria-hidden="true"></span>Report lost</a>
+        </div>
+      </div>
+
+      <section class="console-sheet__section" aria-label="My queue">
+        <div class="tile-grid">
+        <article class="portal-tile portal-tile--raised">
+          <div class="portal-tile__head">
+            <span class="portal-tile__icon"><span class="icon icon--file-text" aria-hidden="true"></span></span>
+            <span class="portal-tile__meta portal-tile__meta--spaced">2 applications</span>
+          </div>
+          <p class="portal-tile__label">Drafts to finish</p>
+          <p class="portal-tile__value">$30<span class="amount__cents">.00</span></p>
+        </article>
+        <article class="portal-tile">
+          <div class="portal-tile__head">
+            <span class="portal-tile__icon"><span class="icon icon--wallet" aria-hidden="true"></span></span>
+            <span class="portal-tile__meta portal-tile__meta--spaced">2 applications</span>
+          </div>
+          <p class="portal-tile__label">Awaiting payment</p>
+          <p class="portal-tile__value">$35<span class="amount__cents">.00</span></p>
+        </article>
+        <article class="portal-tile">
+          <div class="portal-tile__head">
+            <span class="portal-tile__icon"><span class="icon icon--check" aria-hidden="true"></span></span>
+            <span class="portal-tile__meta portal-tile__meta--spaced">4 applications</span>
+          </div>
+          <p class="portal-tile__label">With supervisor</p>
+          <p class="portal-tile__value">$60<span class="amount__cents">.00</span></p>
+        </article>
+        <a class="add-tile" href="new_enrollment.html"><span class="icon icon--plus" aria-hidden="true"></span>New enrollment</a>
+        </div>
+      </section>
+
+      <section class="console-sheet__section" aria-labelledby="recent-title">
+        <div class="section-heading">
+          <div>
+            <h2 class="section-heading__title section-heading__title--lg" id="recent-title">Recent applications</h2>
+            <p class="section-heading__lead">Follow today’s applicants from enrollment to collection, all in one place.</p>
+          </div>
+          <a class="button button--primary" href="#">View all</a>
+        </div>
+        <div class="record-row">
+          <article class="record-card">
+            <header class="record-card__head">
+              <span class="avatar" aria-hidden="true">JN</span>
+              <h3 class="record-card__title">Ngwa Jane</h3>
+              <span class="status-badge status-badge--success"><span class="icon icon--arrow-up" aria-hidden="true"></span>Paid</span>
+            </header>
+            <p class="record-card__value">$25<span class="amount__cents">.00</span></p>
+            <p class="record-card__meta">Premium · M-Pesa</p>
+            <div class="record-card__foot record-card__foot--ruled">
+              <div class="pipeline" role="img" aria-label="Stage: Paid">
+                <div class="pipeline__track"><span class="pipeline__node pipeline__node--done"></span><span class="pipeline__link pipeline__link--done"></span><span class="pipeline__node pipeline__node--done"></span><span class="pipeline__link"></span><span class="pipeline__node"></span><span class="pipeline__link"></span><span class="pipeline__node"></span><span class="pipeline__link"></span><span class="pipeline__node"></span></div>
+                <p class="pipeline__labels"><span>Enrolled</span><span>Paid</span><span>Approved</span><span>Printed</span><span>Collected</span></p>
+              </div>
+            </div>
+          </article>
+          <article class="record-card">
+            <header class="record-card__head">
+              <span class="avatar" aria-hidden="true">EP</span>
+              <h3 class="record-card__title">Ekema Paul</h3>
+              <span class="status-badge status-badge--success"><span class="icon icon--arrow-up" aria-hidden="true"></span>Approved</span>
+            </header>
+            <p class="record-card__value">$5<span class="amount__cents">.00</span></p>
+            <p class="record-card__meta">Standard · Cash</p>
+            <div class="record-card__foot record-card__foot--ruled">
+              <div class="pipeline" role="img" aria-label="Stage: Approved">
+                <div class="pipeline__track"><span class="pipeline__node pipeline__node--done"></span><span class="pipeline__link pipeline__link--done"></span><span class="pipeline__node pipeline__node--done"></span><span class="pipeline__link pipeline__link--done"></span><span class="pipeline__node pipeline__node--done"></span><span class="pipeline__link"></span><span class="pipeline__node"></span><span class="pipeline__link"></span><span class="pipeline__node"></span></div>
+                <p class="pipeline__labels"><span>Enrolled</span><span>Paid</span><span>Approved</span><span>Printed</span><span>Collected</span></p>
+              </div>
+            </div>
+          </article>
+          <article class="record-card">
+            <header class="record-card__head">
+              <span class="avatar" aria-hidden="true">TE</span>
+              <h3 class="record-card__title">Tabi Eric</h3>
+              <span class="status-badge status-badge--danger"><span class="icon icon--arrow-down" aria-hidden="true"></span>Unpaid</span>
+            </header>
+            <p class="record-card__value">$5<span class="amount__cents">.00</span></p>
+            <p class="record-card__meta">Standard · Pending</p>
+            <div class="record-card__foot record-card__foot--ruled">
+              <div class="pipeline" role="img" aria-label="Stage: Not started">
+                <div class="pipeline__track"><span class="pipeline__node pipeline__node--alert"></span><span class="pipeline__link"></span><span class="pipeline__node"></span><span class="pipeline__link"></span><span class="pipeline__node"></span><span class="pipeline__link"></span><span class="pipeline__node"></span><span class="pipeline__link"></span><span class="pipeline__node"></span></div>
+                <p class="pipeline__labels"><span>Enrolled</span><span>Paid</span><span>Approved</span><span>Printed</span><span>Collected</span></p>
+              </div>
+            </div>
+          </article>
+          <article class="record-card">
+            <header class="record-card__head">
+              <span class="avatar" aria-hidden="true">FG</span>
+              <h3 class="record-card__title">Fon Grace</h3>
+              <span class="status-badge status-badge--success"><span class="icon icon--arrow-up" aria-hidden="true"></span>Ready</span>
+            </header>
+            <p class="record-card__value">$10<span class="amount__cents">.00</span></p>
+            <p class="record-card__meta">Gold · Orange Money</p>
+            <div class="record-card__foot record-card__foot--ruled">
+              <div class="pipeline" role="img" aria-label="Stage: Printed">
+                <div class="pipeline__track"><span class="pipeline__node pipeline__node--done"></span><span class="pipeline__link pipeline__link--done"></span><span class="pipeline__node pipeline__node--done"></span><span class="pipeline__link pipeline__link--done"></span><span class="pipeline__node pipeline__node--done"></span><span class="pipeline__link pipeline__link--done"></span><span class="pipeline__node pipeline__node--done"></span><span class="pipeline__link"></span><span class="pipeline__node"></span></div>
+                <p class="pipeline__labels"><span>Enrolled</span><span>Paid</span><span>Approved</span><span>Printed</span><span>Collected</span></p>
+              </div>
+            </div>
+          </article>
+          <article class="record-card">
+            <header class="record-card__head">
+              <span class="avatar" aria-hidden="true">ML</span>
+              <h3 class="record-card__title">Mokube Linda</h3>
+              <span class="status-badge status-badge--danger"><span class="icon icon--arrow-down" aria-hidden="true"></span>Draft</span>
+            </header>
+            <p class="record-card__value">$10<span class="amount__cents">.00</span></p>
+            <p class="record-card__meta">Gold · Not started</p>
+            <div class="record-card__foot record-card__foot--ruled">
+              <div class="pipeline" role="img" aria-label="Stage: Not started">
+                <div class="pipeline__track"><span class="pipeline__node"></span><span class="pipeline__link"></span><span class="pipeline__node"></span><span class="pipeline__link"></span><span class="pipeline__node"></span><span class="pipeline__link"></span><span class="pipeline__node"></span><span class="pipeline__link"></span><span class="pipeline__node"></span></div>
+                <p class="pipeline__labels"><span>Enrolled</span><span>Paid</span><span>Approved</span><span>Printed</span><span>Collected</span></p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

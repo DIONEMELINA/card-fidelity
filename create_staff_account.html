@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Create staff account · Fidelity</title>
+    <link rel="icon" href="assets/icons/fidelity-mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="assets/css/tokens.css" />
+    <link rel="stylesheet" href="assets/css/icons.css" />
+    <link rel="stylesheet" href="assets/css/base.css" />
+    <link rel="stylesheet" href="assets/css/components.css" />
+    <link rel="stylesheet" href="assets/css/layout.css" />
+    <link rel="stylesheet" href="assets/css/console.css" />
+    <link rel="stylesheet" href="assets/css/pages/staff-account.css" />
+  </head>
+  <body>
+    <header class="page-header">
+      <nav class="console-nav" aria-label="Primary">
+        <div class="console-nav__links">
+          <a class="console-nav__link" href="admin_overview.html"><span class="icon icon--home" aria-hidden="true"></span>Overview</a>
+          <a class="console-nav__link" href="#"><span class="icon icon--list" aria-hidden="true"></span>Applications</a>
+          <a class="console-nav__link" href="#"><span class="icon icon--wallet" aria-hidden="true"></span>Payments</a>
+          <a class="console-nav__link" href="#"><span class="icon icon--card" aria-hidden="true"></span>Cards</a>
+          <a class="console-nav__link console-nav__link--active" href="create_staff_account.html" aria-current="page"><span class="icon icon--users" aria-hidden="true"></span>Staff</a>
+          <a class="console-nav__link" href="#"><span class="icon icon--globe" aria-hidden="true"></span>Currencies</a>
+          <a class="console-nav__link" href="#"><span class="icon icon--file" aria-hidden="true"></span>Audit log</a>
+          <a class="console-nav__link" href="#"><span class="icon icon--settings" aria-hidden="true"></span>Settings</a>
+        </div>
+        <div class="console-nav__user">
+          <button class="console-nav__bell" type="button" aria-label="Notifications"><span class="icon icon--bell" aria-hidden="true"></span></button>
+          <span class="avatar avatar--md" aria-hidden="true">BT</span>
+          <p class="console-nav__identity">
+            <span class="console-nav__name">Eng. Bobgah Terence</span>
+            <span class="console-nav__role">Super admin · All offices</span>
+          </p>
+        </div>
+      </nav>
+
+      <div class="console-hero">
+        <div class="console-hero__heading">
+          <span class="brand-mark brand-mark--lg"><span class="icon icon--fidelity-sun" aria-hidden="true"></span></span>
+          <h1 class="console-hero__title">Create staff account</h1>
+          <span class="chip"><span class="icon icon--shield" aria-hidden="true"></span>Super admin only</span>
+          <span class="chip"><span class="icon icon--card" aria-hidden="true"></span>Staff ID FC-STAFF-0013</span>
+        </div>
+        <div class="console-hero__actions">
+          <a class="button button--primary" href="admin_overview.html">Cancel</a>
+        </div>
+      </div>
+
+      <div class="stat-grid stat-grid--summary">
+        <section class="stat">
+          <h2 class="stat__label">Credentials checked</h2>
+          <p class="stat__value">3 / 4</p>
+          <div class="stat-grid__dots"><div class="dot-meter" role="img" aria-label="3 of 4 credentials checked"><span class="dot-meter__dot"></span><span class="dot-meter__dot dot-meter__dot--lg"></span><span class="dot-meter__dot"></span><span class="dot-meter__dot dot-meter__dot--lg"></span><span class="dot-meter__dot"></span><span class="dot-meter__dot"></span><span class="dot-meter__dot dot-meter__dot--lg"></span><span class="dot-meter__dot dot-meter__dot--lg"></span><span class="dot-meter__dot dot-meter__dot--lg"></span><span class="dot-meter__dot"></span><span class="dot-meter__dot dot-meter__dot--lg"></span><span class="dot-meter__dot dot-meter__dot--lg"></span><span class="dot-meter__dot"></span><span class="dot-meter__dot"></span><span class="dot-meter__dot dot-meter__dot--lg"></span><span class="dot-meter__dot"></span><span class="dot-meter__dot dot-meter__dot--lg"></span><span class="dot-meter__dot"></span><span class="dot-meter__dot dot-meter__dot--lg"></span><span class="dot-meter__dot dot-meter__dot--empty"></span><span class="dot-meter__dot dot-meter__dot--empty"></span><span class="dot-meter__dot dot-meter__dot--empty"></span><span class="dot-meter__dot dot-meter__dot--empty"></span><span class="dot-meter__dot dot-meter__dot--empty"></span><span class="dot-meter__dot dot-meter__dot--empty"></span></div></div>
+        </section>
+        <section class="stat">
+          <h2 class="stat__label">Role</h2>
+          <p class="stat__value stat__value--md">Enrollment officer</p>
+        </section>
+        <section class="stat">
+          <h2 class="stat__label">Office</h2>
+          <p class="stat__value stat__value--md">Registry Office 01</p>
+        </section>
+        <section class="stat">
+          <h2 class="stat__label">Signs in at</h2>
+          <p class="stat__value stat__value--md">Staff portal</p>
+        </section>
+      </div>
+    </header>
+
+    <main class="page-sheet console-sheet">
+      <div class="tab-bar">
+        <nav class="tab-bar__tabs" aria-label="Account sections">
+            <a class="tab-bar__tab tab-bar__tab--active" href="#" aria-current="page">Details and credentials</a>
+            <a class="tab-bar__tab" href="#">Role and office</a>
+        </nav>
+        <div class="toolbar">
+            <a class="toolbar__action" href="#"><span class="icon icon--download" aria-hidden="true"></span>Upload document</a>
+            <a class="toolbar__action" href="#"><span class="icon icon--file" aria-hidden="true"></span>Print form</a>
+        </div>
+      </div>
+
+      <form action="#" method="post">
+        <section class="staff-form__section" aria-labelledby="staff-personal-title">
+          <h2 class="section-heading__title" id="staff-personal-title">Personal details</h2>
+          <p class="section-heading__lead">As shown on the person’s national ID.</p>
+          <div class="form-grid form-grid--five staff-form__fields">
+              <div class="form-field">
+                <label class="form-field__label" for="first-name">First name</label>
+                <input class="text-input" id="first-name" type="text" value="Mary" />
+              </div>
+              <div class="form-field">
+                <label class="form-field__label" for="surname">Surname</label>
+                <input class="text-input" id="surname" type="text" value="Ekane" />
+              </div>
+              <div class="form-field">
+                <label class="form-field__label" for="national-id">National ID number</label>
+                <input class="text-input" id="national-id" type="text" value="1234 5678 9012" />
+              </div>
+              <div class="form-field">
+                <label class="form-field__label" for="phone">Phone</label>
+                <input class="text-input" id="phone" type="tel" value="+243 8XX XXX XXX" />
+              </div>
+              <div class="form-field">
+                <label class="form-field__label" for="work-email">Work email</label>
+                <input class="text-input" id="work-email" type="email" value="m.ekane@fidelityregistry.cd" />
+              </div>
+          </div>
+        </section>
+
+        <section class="staff-form__section" aria-labelledby="credentials-title">
+          <h2 class="section-heading__title" id="credentials-title">Credentials presented</h2>
+          <p class="section-heading__lead">Every credential must be checked before the account can be created.</p>
+          <div class="record-row record-row--wrap">
+          <article class="record-card record-card--credential">
+            <header class="record-card__head">
+              <span class="avatar" aria-hidden="true"><span class="icon icon--file-text" aria-hidden="true"></span></span>
+              <h3 class="record-card__title">National ID</h3>
+              <span class="status-badge status-badge--success"><span class="icon icon--arrow-up" aria-hidden="true"></span>Checked</span>
+            </header>
+            <p class="record-card__meta">Original seen in person</p>
+          </article>
+          <article class="record-card record-card--credential">
+            <header class="record-card__head">
+              <span class="avatar" aria-hidden="true"><span class="icon icon--file-text" aria-hidden="true"></span></span>
+              <h3 class="record-card__title">Appointment letter</h3>
+              <span class="status-badge status-badge--success"><span class="icon icon--arrow-up" aria-hidden="true"></span>Checked</span>
+            </header>
+            <p class="record-card__meta">appointment.pdf</p>
+          </article>
+          <article class="record-card record-card--credential">
+            <header class="record-card__head">
+              <span class="avatar" aria-hidden="true"><span class="icon icon--file-text" aria-hidden="true"></span></span>
+              <h3 class="record-card__title">Certificate</h3>
+              <span class="status-badge status-badge--success"><span class="icon icon--arrow-up" aria-hidden="true"></span>Checked</span>
+            </header>
+            <p class="record-card__meta">diploma.pdf</p>
+          </article>
+          <article class="record-card record-card--credential">
+            <header class="record-card__head">
+              <span class="avatar" aria-hidden="true"><span class="icon icon--file-text" aria-hidden="true"></span></span>
+              <h3 class="record-card__title">Confidentiality agreement</h3>
+              <span class="status-badge status-badge--danger"><span class="icon icon--arrow-down" aria-hidden="true"></span>Missing</span>
+            </header>
+            <p class="record-card__meta">Awaiting signature</p>
+          </article>
+          </div>
+        </section>
+
+        <section class="staff-form__section" role="radiogroup" aria-labelledby="role-title">
+          <div class="section-heading">
+            <div>
+              <h2 class="section-heading__title" id="role-title">Role</h2>
+              <p class="section-heading__lead">Each role sees only the screens it needs.</p>
+            </div>
+            <div class="form-field staff-form__office">
+              <label class="form-field__label" for="office">Office</label>
+              <select class="text-input select-input" id="office">
+                <option selected>Registry Office 01</option>
+                <option>Registry Office 02</option>
+              </select>
+            </div>
+          </div>
+          <div class="tile-grid tile-grid--five staff-form__roles">
+        <label class="role-option portal-tile portal-tile--selected">
+          <span class="portal-tile__head">
+            <span class="portal-tile__icon"><span class="icon icon--users" aria-hidden="true"></span></span>
+            <span class="portal-tile__meta">Role</span>
+          </span>
+          <span class="portal-tile__label">Enrollment officer</span>
+          <span class="portal-tile__value">Selected</span>
+          <span class="portal-tile__note">Enrol, take payments, hand over cards</span>
+        </label>
+        <label class="role-option portal-tile">
+          <span class="portal-tile__head">
+            <span class="portal-tile__icon"><span class="icon icon--users" aria-hidden="true"></span></span>
+            <span class="portal-tile__meta">Role</span>
+          </span>
+          <span class="portal-tile__label">Supervisor</span>
+          <span class="portal-tile__value">Select</span>
+          <span class="portal-tile__note">Approve or reject applications</span>
+        </label>
+        <label class="role-option portal-tile">
+          <span class="portal-tile__head">
+            <span class="portal-tile__icon"><span class="icon icon--users" aria-hidden="true"></span></span>
+            <span class="portal-tile__meta">Role</span>
+          </span>
+          <span class="portal-tile__label">Finance</span>
+          <span class="portal-tile__value">Select</span>
+          <span class="portal-tile__note">Payments, refunds and reports</span>
+        </label>
+        <label class="role-option portal-tile">
+          <span class="portal-tile__head">
+            <span class="portal-tile__icon"><span class="icon icon--users" aria-hidden="true"></span></span>
+            <span class="portal-tile__meta">Role</span>
+          </span>
+          <span class="portal-tile__label">Verifier</span>
+          <span class="portal-tile__value">Select</span>
+          <span class="portal-tile__note">Scan and verify cards only</span>
+        </label>
+        <label class="role-option portal-tile">
+          <span class="portal-tile__head">
+            <span class="portal-tile__icon"><span class="icon icon--users" aria-hidden="true"></span></span>
+            <span class="portal-tile__meta">Role</span>
+          </span>
+          <span class="portal-tile__label">Admin</span>
+          <span class="portal-tile__value">Select</span>
+          <span class="portal-tile__note">Offices, tiers, currencies, staff</span>
+        </label>
+          </div>
+        </section>
+
+        <div class="staff-form__footer">
+          <p class="section-heading__lead">An activation link goes to the work email. The person sets a password and a required staff PIN.</p>
+          <button class="button button--primary" type="submit">Create account and send activation</button>
+        </div>
+      </form>
+    </main>
+  </body>
+</html>

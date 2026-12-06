@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Enter your PIN · Fidelity</title>
+    <link rel="icon" href="assets/icons/fidelity-mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="assets/css/tokens.css" />
+    <link rel="stylesheet" href="assets/css/icons.css" />
+    <link rel="stylesheet" href="assets/css/base.css" />
+    <link rel="stylesheet" href="assets/css/components.css" />
+    <link rel="stylesheet" href="assets/css/layout.css" />
+  </head>
+  <body>
+    <header class="page-header">
+      <div class="site-bar">
+        <a class="brand" href="index.html">
+          <span class="brand-mark"><span class="icon icon--fidelity-sun" aria-hidden="true"></span></span>
+          <span class="brand__name">
+            <span class="brand__wordmark">FIDELITY</span>
+            <span>Members</span>
+          </span>
+        </a>
+        <div class="site-bar__actions">
+          <div class="lang-switch" role="group" aria-label="Language">
+            <button class="lang-switch__option lang-switch__option--active" type="button">FR</button>
+            <button class="lang-switch__option" type="button">EN</button>
+          </div>
+          <a class="text-link text-link--inverse" href="index.html">Back to sign in</a>
+        </div>
+      </div>
+
+      <div class="page-hero">
+        <div>
+          <div class="page-hero__heading">
+            <h1 class="page-hero__title">Password accepted</h1>
+            <span class="chip"><span class="icon icon--shield" aria-hidden="true"></span>PIN protected</span>
+          </div>
+          <p class="page-hero__lead">Enter your PIN to finish signing in.</p>
+        </div>
+      </div>
+    </header>
+
+    <main class="page-sheet">
+      <div class="auth-layout">
+        <section class="auth-layout__main" aria-labelledby="enter-pin-title">
+          <header class="auth-panel__header">
+            <h2 class="auth-panel__title" id="enter-pin-title">Enter your PIN</h2>
+            <p class="auth-panel__lead">Signing in as jane.ngwa@mail.com</p>
+          </header>
+
+          <form class="auth-panel__form" action="member_dashboard.html" method="get">
+            <div class="auth-panel__narrow auth-panel__form">
+              <fieldset class="form-field">
+                <legend class="visually-hidden">PIN</legend>
+                <div class="pin-input pin-input--tall">
+                  <input class="pin-input__cell pin-input__cell--filled" type="password" inputmode="numeric" maxlength="1" autocomplete="current-password" value="1" aria-label="PIN digit 1" />
+                  <input class="pin-input__cell pin-input__cell--filled" type="password" inputmode="numeric" maxlength="1" autocomplete="current-password" value="2" aria-label="PIN digit 2" />
+                  <input class="pin-input__cell pin-input__cell--filled" type="password" inputmode="numeric" maxlength="1" autocomplete="current-password" value="3" aria-label="PIN digit 3" />
+                  <input class="pin-input__cell pin-input__cell--filled" type="password" inputmode="numeric" maxlength="1" autocomplete="current-password" value="4" aria-label="PIN digit 4" />
+                  <input class="pin-input__cell pin-input__cell--current" type="password" inputmode="numeric" maxlength="1" autocomplete="current-password" aria-label="PIN digit 5" />
+                  <input class="pin-input__cell" type="password" inputmode="numeric" maxlength="1" autocomplete="current-password" aria-label="PIN digit 6" />
+                </div>
+              </fieldset>
+
+              <div class="auth-panel__row">
+                <p>3 attempts remaining</p>
+                <button class="text-link text-link--strong text-link--button" type="button">Show PIN</button>
+              </div>
+
+              <label class="checkbox-field">
+                <input class="checkbox-field__control" type="checkbox" />
+                <span>Trust this device for 30 days</span>
+              </label>
+            </div>
+
+            <button class="button button--primary button--block" type="submit">Sign in</button>
+
+            <div class="auth-panel__narrow auth-panel__recovery">
+              <a class="text-link text-link--strong" href="#">Forgot your PIN? Reset it by email</a>
+              <p class="auth-panel__note">After 3 wrong PINs the account locks and an administrator is notified.</p>
+            </div>
+          </form>
+        </section>
+
+        <aside class="auth-layout__aside">
+          <article class="fidelity-card" aria-label="Fidelity Card Premium preview">
+            <div class="fidelity-card__top">
+              <p class="fidelity-card__brand"><span class="icon icon--fidelity-sun" aria-hidden="true"></span>FIDELITY CARD</p>
+              <p class="fidelity-card__tier">PREMIUM</p>
+            </div>
+            <div class="fidelity-card__holder" aria-hidden="true">
+              <span class="fidelity-card__photo"></span>
+              <span class="fidelity-card__lines">
+                <span class="fidelity-card__line fidelity-card__line--primary"></span>
+                <span class="fidelity-card__line"></span>
+                <span class="fidelity-card__line fidelity-card__line--secondary"></span>
+              </span>
+            </div>
+            <div class="fidelity-card__bottom">
+              <p class="fidelity-card__number">•••• 817-3</p>
+              <p class="fidelity-card__validity">Valid to 10/2028</p>
+            </div>
+          </article>
+
+          <section class="info-panel">
+            <h3 class="info-panel__title">Signing in from a new device?</h3>
+            <ul class="checklist">
+              <li class="checklist__item"><span class="icon icon--check" aria-hidden="true"></span>We email you after every new sign-in</li>
+              <li class="checklist__item"><span class="icon icon--check" aria-hidden="true"></span>Lost your phone? Report your card from any device</li>
+            </ul>
+          </section>
+        </aside>
+      </div>
+    </main>
+  </body>
+</html>

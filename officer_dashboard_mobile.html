@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Officer dashboard (mobile) · Fidelity</title>
+    <link rel="icon" href="assets/icons/fidelity-mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="assets/css/tokens.css" />
+    <link rel="stylesheet" href="assets/css/icons.css" />
+    <link rel="stylesheet" href="assets/css/base.css" />
+    <link rel="stylesheet" href="assets/css/components.css" />
+    <link rel="stylesheet" href="assets/css/mobile.css" />
+  </head>
+  <body>
+    <div class="mobile-app">
+    <header class="mobile-header">
+      <div class="mobile-header__bar">
+        <div class="mobile-header__brand">
+          <span class="brand-mark"><span class="icon icon--fidelity-sun" aria-hidden="true"></span></span>
+          <div>
+            <h1 class="mobile-header__title">Registry Office 01</h1>
+            <p class="mobile-header__subtitle">Mary Ekane · Officer</p>
+          </div>
+        </div>
+        <button class="mobile-header__bell" type="button" aria-label="Notifications"><span class="icon icon--bell" aria-hidden="true"></span></button>
+      </div>
+
+      <section class="mobile-metric" aria-label="Enrolled today">
+        <h2 class="mobile-metric__label">Enrolled today</h2>
+        <p class="mobile-metric__value">12</p>
+        <dl class="mobile-metric__rows">
+          <div class="mobile-metric__row"><dt>Paid</dt><dd>10</dd></div>
+          <div class="mobile-metric__row"><dt>Awaiting payment</dt><dd>2</dd></div>
+        </dl>
+        <div class="mobile-header__chips">
+          <span class="chip">Target 12 / 15</span>
+          <span class="chip">On shift since 08:00</span>
+        </div>
+      </section>
+    </header>
+
+    <main class="mobile-sheet">
+      <nav class="quick-actions" aria-label="Quick actions">
+        <a class="quick-actions__item" href="new_enrollment.html"><span class="quick-actions__icon"><span class="icon icon--plus" aria-hidden="true"></span></span>New enrollment</a>
+        <a class="quick-actions__item" href="#"><span class="quick-actions__icon"><span class="icon icon--search" aria-hidden="true"></span></span>Find record</a>
+        <a class="quick-actions__item" href="verify_card_mobile.html"><span class="quick-actions__icon"><span class="icon icon--scan" aria-hidden="true"></span></span>Verify card</a>
+        <a class="quick-actions__item" href="#"><span class="quick-actions__icon"><span class="icon icon--renew" aria-hidden="true"></span></span>Renew card</a>
+      </nav>
+
+      <section class="mobile-sheet__section" aria-labelledby="queue-title">
+        <div class="mobile-sheet__heading">
+          <h2 class="mobile-sheet__title" id="queue-title">My queue</h2>
+        </div>
+        <div class="scroll-row scroll-row--queue">
+        <article class="portal-tile">
+          <div class="portal-tile__head">
+            <span class="portal-tile__icon"><span class="icon icon--file-text" aria-hidden="true"></span></span>
+            <span class="portal-tile__meta">2 applications</span>
+          </div>
+          <p class="portal-tile__label">Drafts to finish</p>
+          <p class="portal-tile__value">$30<span class="amount__cents">.00</span></p>
+        </article>
+        <article class="portal-tile">
+          <div class="portal-tile__head">
+            <span class="portal-tile__icon"><span class="icon icon--wallet" aria-hidden="true"></span></span>
+            <span class="portal-tile__meta">2 applications</span>
+          </div>
+          <p class="portal-tile__label">Awaiting payment</p>
+          <p class="portal-tile__value">$35<span class="amount__cents">.00</span></p>
+        </article>
+        <article class="portal-tile">
+          <div class="portal-tile__head">
+            <span class="portal-tile__icon"><span class="icon icon--check" aria-hidden="true"></span></span>
+            <span class="portal-tile__meta">4 applications</span>
+          </div>
+          <p class="portal-tile__label">With supervisor</p>
+          <p class="portal-tile__value">$60<span class="amount__cents">.00</span></p>
+        </article>
+        </div>
+      </section>
+
+      <section class="mobile-sheet__section" aria-labelledby="mobile-recent-title">
+        <div class="mobile-sheet__heading">
+          <h2 class="mobile-sheet__title" id="mobile-recent-title">Recent applications</h2>
+          <a class="text-link mobile-sheet__link" href="officer_dashboard.html">View all</a>
+        </div>
+        <ul class="application-list">
+        <li class="application-list__item">
+          <span class="avatar avatar--xl" aria-hidden="true">JN</span>
+          <div class="application-list__body">
+            <h3 class="application-list__name">Ngwa Jane</h3>
+            <p class="application-list__meta">Premium · $25.00</p>
+          </div>
+          <span class="status-badge status-badge--lg status-badge--success"><span class="icon icon--arrow-up" aria-hidden="true"></span>Paid</span>
+        </li>
+        <li class="application-list__item">
+          <span class="avatar avatar--xl" aria-hidden="true">EP</span>
+          <div class="application-list__body">
+            <h3 class="application-list__name">Ekema Paul</h3>
+            <p class="application-list__meta">Standard · $5.00</p>
+          </div>
+          <span class="status-badge status-badge--lg status-badge--success"><span class="icon icon--arrow-up" aria-hidden="true"></span>Approved</span>
+        </li>
+        <li class="application-list__item">
+          <span class="avatar avatar--xl" aria-hidden="true">TE</span>
+          <div class="application-list__body">
+            <h3 class="application-list__name">Tabi Eric</h3>
+            <p class="application-list__meta">Standard · $5.00</p>
+          </div>
+          <span class="status-badge status-badge--lg status-badge--danger"><span class="icon icon--arrow-down" aria-hidden="true"></span>Unpaid</span>
+        </li>
+        <li class="application-list__item">
+          <span class="avatar avatar--xl" aria-hidden="true">FG</span>
+          <div class="application-list__body">
+            <h3 class="application-list__name">Fon Grace</h3>
+            <p class="application-list__meta">Gold · $10.00</p>
+          </div>
+          <span class="status-badge status-badge--lg status-badge--success"><span class="icon icon--arrow-up" aria-hidden="true"></span>Ready</span>
+        </li>
+        </ul>
+      </section>
+    </main>
+
+    <nav class="bottom-nav" aria-label="App">
+      <a class="bottom-nav__item bottom-nav__item--active" href="officer_dashboard_mobile.html" aria-current="page"><span class="icon icon--home" aria-hidden="true"></span>Home</a>
+      <a class="bottom-nav__item" href="new_enrollment.html"><span class="icon icon--plus" aria-hidden="true"></span>Enrol</a>
+      <a class="bottom-nav__item" href="verify_card_mobile.html"><span class="icon icon--scan" aria-hidden="true"></span>Verify</a>
+      <a class="bottom-nav__item" href="#"><span class="icon icon--card" aria-hidden="true"></span>Cards</a>
+      <a class="bottom-nav__item" href="#"><span class="icon icon--users" aria-hidden="true"></span>Me</a>
+    </nav>
+    </div>
+  </body>
+</html>

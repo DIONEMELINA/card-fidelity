@@ -3,146 +3,117 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Staff Portal</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
-    <script src="https://unpkg.com/lucide@latest"></script>
-    <link rel="stylesheet" href="fidelity_staff_portal.css" />
+    <title>Staff sign in · Fidelity</title>
+    <link rel="icon" href="assets/icons/fidelity-mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="assets/css/tokens.css" />
+    <link rel="stylesheet" href="assets/css/icons.css" />
+    <link rel="stylesheet" href="assets/css/base.css" />
+    <link rel="stylesheet" href="assets/css/components.css" />
+    <link rel="stylesheet" href="assets/css/layout.css" />
   </head>
   <body>
-    <header>
-      <nav>
-        <div class="nav_header">
-          <div class="left-nav">
-            <div class="nav_logo">
-              <i data-lucide="settings" class="logo"></i>
-            </div>
-
-            <p>
-              FIDELITY
-              <br />
-              <span class="staff_text">Staff portal </span>
-            </p>
+    <header class="page-header">
+      <div class="site-bar">
+        <a class="brand" href="fidelity_staff_portal.html">
+          <span class="brand-mark"><span class="icon icon--fidelity-sun" aria-hidden="true"></span></span>
+          <span class="brand__name">
+            <span class="brand__wordmark">FIDELITY</span>
+            <span>Staff portal</span>
+          </span>
+        </a>
+        <div class="site-bar__actions">
+          <div class="lang-switch" role="group" aria-label="Language">
+            <button class="lang-switch__option lang-switch__option--active" type="button">FR</button>
+            <button class="lang-switch__option" type="button">EN</button>
           </div>
-
-          <div class="right-nav">
-            <div class="lang_toggle">
-              <button class="lang_fr">FR</button>
-              <button class="lang_en">EN</button>
-            </div>
-
-            <div class="registry_sec">
-              <button class="regsistry_button">Registry staff portal</button>
-              <hr class="registry_hr" />
-            </div>
-          </div>
+          <a class="text-link text-link--inverse" href="index.html">Public sign in</a>
         </div>
+      </div>
 
-        <hr class="nav_hr" />
-      </nav>
-
-      <div class="welcome_section">
-        <div class="welcome_container">
-          <h1>Staff and administrators</h1>
-
-          <div class="protect_section">
-            <i data-lucide="dot" class="shield_logo"></i>
-            <p class="protect_text">Restricted</p>
+      <div class="page-hero">
+        <div>
+          <div class="page-hero__heading">
+            <h1 class="page-hero__title">Staff and administrators</h1>
+            <span class="chip"><span class="icon icon--shield" aria-hidden="true"></span>Restricted</span>
+            <span class="chip"><span class="chip__dot" aria-hidden="true"></span>staff.fidelitycard.cd</span>
           </div>
-
-          <div class="currency_sec">
-            <i data-lucide="globe" class="globe_logo"></i>
-            <p class="currency_text">staff.fidelitycard.cd</p>
-          </div>
+          <p class="page-hero__lead">Restricted access to the Fidelity registry.</p>
         </div>
-
-        <p class="card_identity">Restricted access to the Fidelity registry.</p>
       </div>
     </header>
 
-    <main>
-      <section class="left_main_section">
-        <h2>Staff sign in</h2>
-        <p class="sub_heading_text">
-          Use the staff ID and password issued by the super admin.
-        </p>
+    <main class="page-sheet">
+      <div class="auth-layout">
+        <section class="auth-layout__main" aria-labelledby="staff-sign-in-title">
+          <header class="auth-panel__header">
+            <h2 class="auth-panel__title" id="staff-sign-in-title">Staff sign in</h2>
+            <p class="auth-panel__lead">Use the staff ID and password issued by the super admin.</p>
+          </header>
 
-        <div class="staff_id">
-          <label for="text">Staff ID</label>
-          <input type="text" placeholder="FC-STAFF-0012" />
-        </div>
+          <form class="auth-panel__form" action="officer_dashboard.html" method="get">
+            <div class="auth-panel__narrow auth-panel__form">
+              <div class="form-field">
+                <label class="form-field__label" for="staff-id">Staff ID</label>
+                <input class="text-input text-input--mono" id="staff-id" type="text" value="FC-STAFF-0012" autocomplete="username" />
+              </div>
 
-        <div class="form_group">
-          <div class="password_forgot_password">
-            <label for="password">Password</label>
-            <a href="#">Forgot password?</a>
-          </div>
+              <div class="form-field">
+                <label class="form-field__label" for="staff-password">Password</label>
+                <div class="password-input">
+                  <input class="text-input text-input--password" id="staff-password" type="password" value="password123" autocomplete="current-password" />
+                  <button class="password-input__toggle" type="button">Show</button>
+                </div>
+              </div>
 
-          <div class="password_input">
-            <input type="password" id="password" placeholder="••••••••••••" />
+              <fieldset class="form-field">
+                <legend class="form-field__label form-field__legend">Staff PIN · required</legend>
+                <div class="pin-input">
+                  <input class="pin-input__cell pin-input__cell--filled" type="password" inputmode="numeric" maxlength="1" autocomplete="current-password" value="1" aria-label="Staff PIN digit 1" />
+                  <input class="pin-input__cell pin-input__cell--filled" type="password" inputmode="numeric" maxlength="1" autocomplete="current-password" value="2" aria-label="Staff PIN digit 2" />
+                  <input class="pin-input__cell pin-input__cell--filled" type="password" inputmode="numeric" maxlength="1" autocomplete="current-password" value="3" aria-label="Staff PIN digit 3" />
+                  <input class="pin-input__cell pin-input__cell--current" type="password" inputmode="numeric" maxlength="1" autocomplete="current-password" aria-label="Staff PIN digit 4" />
+                  <input class="pin-input__cell" type="password" inputmode="numeric" maxlength="1" autocomplete="current-password" aria-label="Staff PIN digit 5" />
+                  <input class="pin-input__cell" type="password" inputmode="numeric" maxlength="1" autocomplete="current-password" aria-label="Staff PIN digit 6" />
+                </div>
+              </fieldset>
+            </div>
 
-            <button type="button" class="show_button">Show</button>
-          </div>
-        </div>
+            <button class="button button--primary button--block" type="submit">Sign in to staff portal</button>
 
-        <div class="staff_pin">
-          <p>Staff PIN · required</p>
+            <div class="auth-panel__narrow auth-panel__form">
+              <p class="notice">
+                <span class="icon icon--shield" aria-hidden="true"></span>
+                <span>Authorised personnel only. Access is limited to registered office networks, and every sign-in is recorded in the audit log.</span>
+              </p>
 
-          <div class="input_password">
-            <input type="password" />
-            <input type="password" />
-            <input type="password" />
-            <input type="password" />
-            <input type="password" />
-            <input type="password" />
-          </div>
-        </div>
+              <div class="auth-panel__footer">
+                <p>Lost your credentials? Contact the super admin.</p>
+                <a class="text-link" href="index.html">Public sign in</a>
+              </div>
+            </div>
+          </form>
+        </section>
 
-        <div class="authorised_personnel_highlight">
-          <i data-lucide="shield"></i>
-          <p>
-            Authorised personnel only. Access is limited to registered office
-            networks, and every sign-in is recorded in the audit log.
-          </p>
-        </div>
+        <aside class="auth-layout__aside">
+          <article class="portal-tile portal-tile--compact">
+            <div class="portal-tile__head">
+              <span class="portal-tile__icon portal-tile__icon--brand"><span class="icon icon--fidelity-sun" aria-hidden="true"></span></span>
+              <span class="portal-tile__meta">staff.fidelitycard.cd</span>
+            </div>
+            <p class="portal-tile__label">Registry staff portal</p>
+            <p class="portal-tile__value">Restricted</p>
+          </article>
 
-        <div class="lost_credential_section">
-          <p>Lost your credentials? <a href="">Contact the super admin. </a></p>
-          <a href="">Public sign in</a>
-        </div>
-      </section>
-      <section></section>
-
-      <section class="right_main_section">
-        <div class="staff_card">
-          <div class="card_nav">
-            <i data-lucide="settings" class="logo"></i>
-            <p>staff.fidelitycard.cd</p>
-          </div>
-          <p class="staff_portal_text">Registry staff portal</p>
-          <h3>Restricted</h3>
-        </div>
-
-        <div class="after_you_sign_check">
-          <h4>After you sign in</h4>
-          <div class="sign_in_checks">
-            <i data-lucide="check"></i>
-            <p>Officers land on their dashboard</p>
-          </div>
-          <div class="sign_in_checks">
-            <i data-lucide="check"></i>
-            <p>Admins land on the admin console</p>
-          </div>
-          <div class="sign_in_checks">
-            <i data-lucide="check"></i>
-            <p>Your role decides what you can see</p>
-          </div>
-        </div>
-      </section>
+          <section class="info-panel">
+            <h3 class="info-panel__title">After you sign in</h3>
+            <ul class="checklist">
+              <li class="checklist__item"><span class="icon icon--check" aria-hidden="true"></span>Officers land on their dashboard</li>
+              <li class="checklist__item"><span class="icon icon--check" aria-hidden="true"></span>Admins land on the admin console</li>
+              <li class="checklist__item"><span class="icon icon--check" aria-hidden="true"></span>Your role decides what you can see</li>
+            </ul>
+          </section>
+        </aside>
+      </div>
     </main>
   </body>
 </html>

@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>New enrollment · Fidelity</title>
+    <link rel="icon" href="assets/icons/fidelity-mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="assets/css/tokens.css" />
+    <link rel="stylesheet" href="assets/css/icons.css" />
+    <link rel="stylesheet" href="assets/css/base.css" />
+    <link rel="stylesheet" href="assets/css/components.css" />
+    <link rel="stylesheet" href="assets/css/layout.css" />
+    <link rel="stylesheet" href="assets/css/console.css" />
+    <link rel="stylesheet" href="assets/css/pages/enrollment.css" />
+  </head>
+  <body>
+    <header class="page-header">
+      <nav class="console-nav" aria-label="Primary">
+        <div class="console-nav__links">
+          <a class="console-nav__link" href="officer_dashboard.html"><span class="icon icon--home" aria-hidden="true"></span>Dashboard</a>
+          <a class="console-nav__link console-nav__link--active" href="new_enrollment.html" aria-current="page"><span class="icon icon--list" aria-hidden="true"></span>Enrollments</a>
+          <a class="console-nav__link" href="#"><span class="icon icon--check" aria-hidden="true"></span>Approvals</a>
+          <a class="console-nav__link" href="#"><span class="icon icon--card" aria-hidden="true"></span>Cards</a>
+          <a class="console-nav__link" href="verify_card_mobile.html"><span class="icon icon--scan" aria-hidden="true"></span>Verify</a>
+          <a class="console-nav__link" href="#"><span class="icon icon--help" aria-hidden="true"></span>Help</a>
+        </div>
+        <div class="console-nav__user">
+          <button class="console-nav__bell" type="button" aria-label="Notifications"><span class="icon icon--bell" aria-hidden="true"></span></button>
+          <span class="avatar avatar--md" aria-hidden="true">ME</span>
+          <p class="console-nav__identity">
+            <span class="console-nav__name">Mary Ekane</span>
+            <span class="console-nav__role">Enrollment officer · Office 01</span>
+          </p>
+        </div>
+      </nav>
+
+      <div class="console-hero">
+        <div class="console-hero__heading">
+          <span class="brand-mark brand-mark--lg"><span class="icon icon--fidelity-sun" aria-hidden="true"></span></span>
+          <h1 class="console-hero__title">New enrollment</h1>
+          <span class="chip"><span class="chip__dot" aria-hidden="true"></span>APP-2026-000125 · Draft</span>
+          <span class="chip"><span class="icon icon--card" aria-hidden="true"></span>Card number assigned on approval</span>
+        </div>
+        <div class="console-hero__actions">
+          <a class="button button--primary" href="#">Save draft</a>
+        </div>
+      </div>
+
+      <ol class="stat-grid stat-grid--steps" aria-label="Enrollment steps">
+        <li class="stat" aria-current="step">
+          <p class="stat__label">Step 1</p>
+          <p class="stat__value">Details</p>
+          <div class="stat-grid__dots"><div class="dot-meter" role="img" aria-label="Step 1 of 4"><span class="dot-meter__dot"></span><span class="dot-meter__dot dot-meter__dot--lg"></span><span class="dot-meter__dot"></span><span class="dot-meter__dot dot-meter__dot--lg"></span><span class="dot-meter__dot"></span><span class="dot-meter__dot"></span><span class="dot-meter__dot dot-meter__dot--lg"></span><span class="dot-meter__dot dot-meter__dot--empty"></span><span class="dot-meter__dot dot-meter__dot--empty"></span><span class="dot-meter__dot dot-meter__dot--empty"></span><span class="dot-meter__dot dot-meter__dot--empty"></span><span class="dot-meter__dot dot-meter__dot--empty"></span><span class="dot-meter__dot dot-meter__dot--empty"></span><span class="dot-meter__dot dot-meter__dot--empty"></span><span class="dot-meter__dot dot-meter__dot--empty"></span><span class="dot-meter__dot dot-meter__dot--empty"></span><span class="dot-meter__dot dot-meter__dot--empty"></span><span class="dot-meter__dot dot-meter__dot--empty"></span><span class="dot-meter__dot dot-meter__dot--empty"></span><span class="dot-meter__dot dot-meter__dot--empty"></span><span class="dot-meter__dot dot-meter__dot--empty"></span><span class="dot-meter__dot dot-meter__dot--empty"></span><span class="dot-meter__dot dot-meter__dot--empty"></span><span class="dot-meter__dot dot-meter__dot--empty"></span><span class="dot-meter__dot dot-meter__dot--empty"></span></div></div>
+        </li>
+        <li class="stat stat--inactive">
+          <p class="stat__label">Step 2</p>
+          <p class="stat__value">Photo</p>
+        </li>
+        <li class="stat stat--inactive">
+          <p class="stat__label">Step 3</p>
+          <p class="stat__value">Tier and payment</p>
+        </li>
+        <li class="stat stat--inactive">
+          <p class="stat__label">Step 4</p>
+          <p class="stat__value">Review</p>
+        </li>
+      </ol>
+    </header>
+
+    <main class="page-sheet console-sheet">
+      <div class="tab-bar">
+        <nav class="tab-bar__tabs" aria-label="Enrollment sections">
+            <a class="tab-bar__tab tab-bar__tab--active" href="#" aria-current="page">Personal details</a>
+            <a class="tab-bar__tab" href="#">Photo and signature</a>
+            <a class="tab-bar__tab" href="#">Tier and payment</a>
+            <a class="tab-bar__tab" href="#">Review</a>
+        </nav>
+        <div class="toolbar">
+            <a class="toolbar__action" href="#"><span class="icon icon--scan" aria-hidden="true"></span>Scan ID document</a>
+            <a class="toolbar__action" href="#"><span class="icon icon--search" aria-hidden="true"></span>Find existing</a>
+            <a class="toolbar__action" href="#"><span class="icon icon--renew" aria-hidden="true"></span>Clear form</a>
+        </div>
+      </div>
+
+      <form action="#" method="post">
+        <div class="enrollment-layout">
+          <section class="enrollment-layout__details" aria-labelledby="personal-title">
+            <div>
+              <h2 class="section-heading__title" id="personal-title">Personal details</h2>
+              <p class="section-heading__lead">Check every field against the applicant’s ID document.</p>
+            </div>
+            <div class="form-grid form-grid--seven">
+              <div class="form-field">
+                <label class="form-field__label" for="surname">Surname</label>
+                <input class="text-input" id="surname" type="text" value="NGWA" />
+              </div>
+              <div class="form-field">
+                <label class="form-field__label" for="given-names">Given names</label>
+                <input class="text-input" id="given-names" type="text" value="Jane Mbi" />
+              </div>
+              <div class="form-field">
+                <label class="form-field__label" for="sex">Sex</label>
+                <input class="text-input" id="sex" type="text" value="Female" />
+              </div>
+              <div class="form-field">
+                <label class="form-field__label" for="dob">Date of birth</label>
+                <input class="text-input" id="dob" type="text" value="12.03.1994" />
+              </div>
+              <div class="form-field">
+                <label class="form-field__label" for="birthplace">Place of birth</label>
+                <input class="text-input" id="birthplace" type="text" value="Kinshasa" />
+              </div>
+              <div class="form-field">
+                <label class="form-field__label" for="nationality">Nationality</label>
+                <input class="text-input" id="nationality" type="text" value="Congolese" />
+              </div>
+              <div class="form-field">
+                <label class="form-field__label" for="national-id">National ID number</label>
+                <input class="text-input" id="national-id" type="text" value="1234 5678 9012" />
+              </div>
+              <div class="form-field">
+                <label class="form-field__label" for="occupation">Occupation</label>
+                <input class="text-input" id="occupation" type="text" value="Accountant" />
+              </div>
+              <div class="form-field">
+                <label class="form-field__label" for="height">Height (cm)</label>
+                <input class="text-input" id="height" type="text" value="168" />
+              </div>
+              <div class="form-field">
+                <label class="form-field__label" for="blood-group">Blood group</label>
+                <input class="text-input" id="blood-group" type="text" value="O+" />
+              </div>
+              <div class="form-field">
+                <label class="form-field__label" for="quarter">Quarter</label>
+                <input class="text-input" id="quarter" type="text" value="Gombe" />
+              </div>
+              <div class="form-field">
+                <label class="form-field__label" for="applicant-phone">Phone</label>
+                <input class="text-input" id="applicant-phone" type="tel" value="+243 8XX XXX XXX" />
+              </div>
+              <div class="form-field">
+                <label class="form-field__label" for="address">Residential address</label>
+                <input class="text-input" id="address" type="text" value="Avenue de la Justice, Gombe" />
+              </div>
+              <div class="form-field">
+                <label class="form-field__label" for="emergency-contact">Emergency contact</label>
+                <input class="text-input" id="emergency-contact" type="text" value="Peter Ngwa" />
+              </div>
+              <div class="form-field">
+                <label class="form-field__label" for="emergency-phone">Emergency phone</label>
+                <input class="text-input" id="emergency-phone" type="tel" value="+243 8XX XXX XXX" />
+              </div>
+            </div>
+            <p class="notice"><span class="icon icon--check" aria-hidden="true"></span><span>No duplicates found. Checked name and date of birth, phone and national ID against 4,812 records.</span></p>
+          </section>
+
+          <section class="enrollment-layout__capture" aria-label="Photo and signature">
+            <div class="camera-panel">
+              <span class="portal-tile__icon camera-panel__icon"><span class="icon icon--scan" aria-hidden="true"></span></span>
+              <p class="camera-panel__status">Live camera</p>
+              <span class="camera-panel__guide" aria-hidden="true"></span>
+              <p class="camera-panel__hint">Align the face inside the outline</p>
+            </div>
+            <button class="button button--primary button--block" type="button">Capture photo</button>
+            <div class="signature-pad">
+              <p class="signature-pad__label">Signature</p>
+              <div class="signature-pad__area">
+                <span class="signature-pad__line" aria-hidden="true"></span>
+                <span>Applicant signs here</span>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <section class="tier-section" role="radiogroup" aria-labelledby="tier-title">
+          <div class="section-heading tier-section__header">
+            <div>
+              <h2 class="section-heading__title" id="tier-title">Card tier</h2>
+              <p class="section-heading__lead">Prices are in USD. Mobile money and cash can pay in USD or CDF.</p>
+            </div>
+            <div class="form-field tier-section__currency">
+              <label class="form-field__label" for="pay-currency">Applicant pays in</label>
+              <select class="text-input select-input" id="pay-currency">
+                <option selected>USD · US dollar</option>
+                <option>CDF · Congolese franc</option>
+              </select>
+            </div>
+          </div>
+          <div class="tier-section__options">
+        <label class="tier-option portal-tile">
+          <span class="portal-tile__head">
+            <span class="portal-tile__icon portal-tile__icon--brand"><span class="icon icon--fidelity-sun" aria-hidden="true"></span></span>
+            <span class="portal-tile__meta">Black card</span>
+          </span>
+          <span class="portal-tile__label">Standard</span>
+          <span class="portal-tile__value">$5<span class="amount__cents">.00</span></span>
+        </label>
+        <label class="tier-option portal-tile">
+          <span class="portal-tile__head">
+            <span class="portal-tile__icon portal-tile__icon--brand"><span class="icon icon--fidelity-sun" aria-hidden="true"></span></span>
+            <span class="portal-tile__meta">Gold lion and frame</span>
+          </span>
+          <span class="portal-tile__label">Gold</span>
+          <span class="portal-tile__value">$10<span class="amount__cents">.00</span></span>
+        </label>
+        <label class="tier-option portal-tile portal-tile--raised portal-tile--selected">
+          <span class="portal-tile__head">
+            <span class="portal-tile__icon portal-tile__icon--brand"><span class="icon icon--fidelity-sun" aria-hidden="true"></span></span>
+            <span class="portal-tile__meta">Hologram strip</span>
+          </span>
+          <span class="portal-tile__label">Premium</span>
+          <span class="portal-tile__value">$25<span class="amount__cents">.00</span></span>
+        </label>
+          </div>
+        </section>
+
+        <div class="enrollment-actions">
+          <a class="button button--secondary" href="officer_dashboard.html">Save draft and exit</a>
+          <button class="button button--primary" type="submit">Continue to photo and signature</button>
+        </div>
+      </form>
+    </main>
+  </body>
+</html>

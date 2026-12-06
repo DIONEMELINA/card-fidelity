@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Verify your email · Fidelity</title>
+    <link rel="icon" href="assets/icons/fidelity-mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="assets/css/tokens.css" />
+    <link rel="stylesheet" href="assets/css/icons.css" />
+    <link rel="stylesheet" href="assets/css/base.css" />
+    <link rel="stylesheet" href="assets/css/components.css" />
+    <link rel="stylesheet" href="assets/css/layout.css" />
+  </head>
+  <body>
+    <header class="page-header">
+      <div class="site-bar">
+        <a class="brand" href="index.html">
+          <span class="brand-mark"><span class="icon icon--fidelity-sun" aria-hidden="true"></span></span>
+          <span class="brand__name">
+            <span class="brand__wordmark">FIDELITY</span>
+            <span>Members</span>
+          </span>
+        </a>
+        <div class="site-bar__actions">
+          <div class="lang-switch" role="group" aria-label="Language">
+            <button class="lang-switch__option lang-switch__option--active" type="button">FR</button>
+            <button class="lang-switch__option" type="button">EN</button>
+          </div>
+          <a class="text-link text-link--inverse" href="index.html">Sign in</a>
+        </div>
+      </div>
+
+      <div class="page-hero">
+        <div>
+          <div class="page-hero__heading">
+            <h1 class="page-hero__title">Verify your email</h1>
+            <span class="chip"><span class="icon icon--check" aria-hidden="true"></span>Email only</span>
+            <span class="chip"><span class="chip__dot" aria-hidden="true"></span>Step 2 of 3</span>
+          </div>
+          <p class="page-hero__lead">Confirm your email, then an administrator reviews your account.</p>
+        </div>
+      </div>
+    </header>
+
+    <main class="page-sheet">
+      <div class="auth-layout">
+        <ol class="step-progress auth-layout__steps" aria-label="Registration progress">
+          <li class="step-progress__step step-progress__step--complete">1 · Your details</li>
+          <li class="step-progress__step step-progress__step--current" aria-current="step">2 · Verify email</li>
+          <li class="step-progress__step">3 · Admin review</li>
+        </ol>
+
+        <section class="auth-layout__main" aria-labelledby="code-title">
+          <header class="auth-panel__header">
+            <h2 class="auth-panel__title" id="code-title">Enter the 6-digit code</h2>
+            <p class="auth-panel__lead">Sent to jane.ngwa@mail.com. It expires in 10 minutes.</p>
+          </header>
+
+          <form class="auth-panel__form" action="awaiting_verification.html" method="get">
+            <div class="auth-panel__narrow auth-panel__form">
+              <fieldset class="form-field">
+                <legend class="visually-hidden">Verification code</legend>
+                <div class="pin-input pin-input--code">
+                  <input class="pin-input__cell pin-input__cell--filled" type="text" inputmode="numeric" maxlength="1" autocomplete="one-time-code" value="5" aria-label="Code digit 1" />
+                  <input class="pin-input__cell pin-input__cell--filled" type="text" inputmode="numeric" maxlength="1" autocomplete="one-time-code" value="0" aria-label="Code digit 2" />
+                  <input class="pin-input__cell pin-input__cell--filled" type="text" inputmode="numeric" maxlength="1" autocomplete="one-time-code" value="2" aria-label="Code digit 3" />
+                  <input class="pin-input__cell pin-input__cell--current" type="text" inputmode="numeric" maxlength="1" autocomplete="one-time-code" aria-label="Code digit 4" />
+                  <input class="pin-input__cell" type="text" inputmode="numeric" maxlength="1" autocomplete="one-time-code" aria-label="Code digit 5" />
+                  <input class="pin-input__cell" type="text" inputmode="numeric" maxlength="1" autocomplete="one-time-code" aria-label="Code digit 6" />
+                </div>
+              </fieldset>
+
+              <div class="auth-panel__row">
+                <p>Expires in 9:12</p>
+                <a class="text-link text-link--strong" href="#">Resend code in 0:45</a>
+              </div>
+
+              <p class="notice">
+                <span class="icon icon--help" aria-hidden="true"></span>
+                <span>Can’t find it? Check your spam folder, or go back and correct your email address.</span>
+              </p>
+            </div>
+
+            <button class="button button--primary button--block" type="submit">Verify and submit for review</button>
+
+            <p class="auth-panel__note"><a class="text-link" href="sign_up.html">Back to your details</a></p>
+          </form>
+        </section>
+
+        <aside class="auth-layout__aside">
+          <article class="fidelity-card" aria-label="Fidelity Card Standard preview">
+            <div class="fidelity-card__top">
+              <p class="fidelity-card__brand"><span class="icon icon--fidelity-sun" aria-hidden="true"></span>FIDELITY CARD</p>
+              <p class="fidelity-card__tier">STANDARD</p>
+            </div>
+            <div class="fidelity-card__holder" aria-hidden="true">
+              <span class="fidelity-card__photo"></span>
+              <span class="fidelity-card__lines">
+                <span class="fidelity-card__line fidelity-card__line--primary"></span>
+                <span class="fidelity-card__line"></span>
+                <span class="fidelity-card__line fidelity-card__line--secondary"></span>
+              </span>
+            </div>
+            <div class="fidelity-card__bottom">
+              <p class="fidelity-card__number">•••• 817-3</p>
+              <p class="fidelity-card__validity">Valid to 10/2028</p>
+            </div>
+          </article>
+
+          <section class="info-panel">
+            <h3 class="info-panel__title">After you verify</h3>
+            <ul class="checklist">
+              <li class="checklist__item"><span class="icon icon--check" aria-hidden="true"></span>An administrator reviews your account</li>
+              <li class="checklist__item"><span class="icon icon--check" aria-hidden="true"></span>We email you once it is approved</li>
+              <li class="checklist__item"><span class="icon icon--check" aria-hidden="true"></span>Then apply for your card and pay online</li>
+            </ul>
+          </section>
+        </aside>
+      </div>
+    </main>
+  </body>
+</html>

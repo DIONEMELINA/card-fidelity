@@ -1,0 +1,57 @@
+.staff-form__section {
+  margin-top: 26px;
+}
+
+.staff-form__section + .staff-form__section {
+  margin-top: 30px;
+}
+
+.staff-form__fields {
+  margin-top: 13px;
+}
+
+.staff-form__office {
+  width: 146px;
+}
+
+.staff-form__roles {
+  margin-top: 13px;
+  gap: 13px;
+}
+
+.staff-form__roles .portal-tile {
+  min-height: 121px;
+}
+
+.staff-form__roles .portal-tile__label {
+  margin-top: 0;
+}
+
+.staff-form__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 30px;
+}
+
+.staff-form__footer .button {
+  height: 33px;
+}
+
+@media (max-width: 1200px) {
+  .staff-form__fields {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  .staff-form__fields {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .staff-form__footer {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}

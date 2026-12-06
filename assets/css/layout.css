@@ -1,0 +1,221 @@
+.page-header {
+  padding: 0 var(--page-gutter) 86px;
+  color: var(--color-text-inverse);
+  background: var(--gradient-header);
+}
+
+.site-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 48px;
+  border-bottom: 1px solid var(--color-overlay-line);
+}
+
+.site-bar__actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.page-hero {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24px;
+  padding-top: 30px;
+}
+
+.page-hero__heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.page-hero__title {
+  margin-right: 2px;
+  font-size: 36px;
+  font-weight: var(--font-weight-medium);
+  letter-spacing: var(--letter-spacing-tight);
+  line-height: 48px;
+}
+
+.page-hero__title--compact {
+  font-size: var(--font-size-3xl);
+  line-height: 40px;
+}
+
+.page-hero__lead {
+  margin-top: 6px;
+  font-size: var(--font-size-sm);
+}
+
+.page-hero__actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-top: 6px;
+}
+
+.page-sheet {
+  position: relative;
+  margin: -57px var(--sheet-inset) 0;
+  padding: var(--sheet-padding);
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  border-bottom: 0;
+  border-radius: var(--radius-xl) var(--radius-xl) 0 0;
+  background: var(--gradient-sheet);
+  box-shadow: var(--shadow-sheet);
+}
+
+.auth-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 455px) 308px;
+  justify-content: space-between;
+  gap: 14px 32px;
+  padding-top: 5px;
+  padding-bottom: 26px;
+}
+
+.auth-layout__steps {
+  grid-column: 1 / -1;
+  margin-top: -2px;
+  margin-bottom: 2px;
+}
+
+.auth-layout__main {
+  min-width: 0;
+}
+
+.auth-layout__aside {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.auth-panel__header {
+  margin-bottom: 12px;
+}
+
+.auth-panel__title {
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-medium);
+  letter-spacing: -0.01em;
+  line-height: 24px;
+}
+
+.auth-panel__lead {
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+}
+
+.auth-panel__form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.auth-panel__narrow {
+  width: 416px;
+  max-width: 100%;
+}
+
+.auth-panel__row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  font-size: var(--font-size-sm);
+  color: var(--color-text-muted);
+}
+
+.auth-panel__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding-top: 12px;
+  border-top: 1px solid var(--color-divider);
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+}
+
+.auth-panel__divider {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+}
+
+.auth-panel__divider::before,
+.auth-panel__divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: var(--color-divider);
+}
+
+.auth-panel__note {
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+}
+
+.auth-panel__note--center {
+  text-align: center;
+}
+
+.auth-panel__recovery {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  padding-top: 12px;
+  border-top: 1px solid var(--color-divider);
+}
+
+.auth-panel__actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.auth-panel__actions .button {
+  height: 34px;
+}
+
+@media (max-width: 900px) {
+  .auth-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .auth-layout__aside {
+    max-width: 420px;
+  }
+}
+
+@media (max-width: 600px) {
+  :root {
+    --page-gutter: 16px;
+    --sheet-padding: 16px;
+  }
+
+  .page-hero {
+    flex-direction: column;
+  }
+
+  .page-hero__title {
+    font-size: var(--font-size-3xl);
+    line-height: 40px;
+  }
+
+  .form-grid--two,
+  .auth-panel__actions {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .site-bar__actions .text-link {
+    font-size: var(--font-size-xs);
+  }
+}

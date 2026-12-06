@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Verify card · Fidelity</title>
+    <link rel="icon" href="assets/icons/fidelity-mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="assets/css/tokens.css" />
+    <link rel="stylesheet" href="assets/css/icons.css" />
+    <link rel="stylesheet" href="assets/css/base.css" />
+    <link rel="stylesheet" href="assets/css/components.css" />
+    <link rel="stylesheet" href="assets/css/mobile.css" />
+  </head>
+  <body>
+    <div class="mobile-app">
+    <header class="mobile-header">
+      <div class="mobile-header__bar">
+        <div class="mobile-header__brand">
+          <span class="brand-mark"><span class="icon icon--fidelity-sun" aria-hidden="true"></span></span>
+          <div>
+            <h1 class="mobile-header__title">Verify card</h1>
+            <p class="mobile-header__subtitle">Registry Office 01</p>
+          </div>
+        </div>
+        <button class="mobile-header__bell" type="button" aria-label="Notifications"><span class="icon icon--bell" aria-hidden="true"></span></button>
+      </div>
+
+      <section class="scan-verdict" aria-label="Scan result">
+        <h2 class="scan-verdict__label">Scan result</h2>
+        <div class="scan-verdict__result">
+          <p class="scan-verdict__value">Valid</p>
+          <span class="status-badge status-badge--lg status-badge--success"><span class="icon icon--arrow-up" aria-hidden="true"></span>Signature verified</span>
+        </div>
+        <div class="mobile-header__chips">
+          <span class="chip"><span class="icon icon--scan" aria-hidden="true"></span>14:32 · M. Ekane</span>
+          <span class="chip">Active card</span>
+        </div>
+      </section>
+    </header>
+
+    <main class="mobile-sheet">
+      <article class="holder-card">
+        <span class="holder-card__photo" aria-hidden="true"><span class="icon icon--users" aria-hidden="true"></span></span>
+        <div class="holder-card__body">
+          <div class="holder-card__top">
+            <p class="holder-card__label">Holder</p>
+            <p class="fidelity-card__tier">PREMIUM</p>
+          </div>
+          <h2 class="holder-card__name">NGWA Jane Mbi</h2>
+          <p class="holder-card__number">FC-004817-3</p>
+        </div>
+      </article>
+
+      <p class="verify-caption">Compare the photo with the person presenting the card</p>
+
+      <dl class="fact-grid">
+        <div class="fact-grid__item">
+          <dt class="fact-grid__term">Date of birth</dt>
+          <dd class="fact-grid__value">12.03.1994</dd>
+        </div>
+        <div class="fact-grid__item">
+          <dt class="fact-grid__term">Quarter</dt>
+          <dd class="fact-grid__value">Gombe</dd>
+        </div>
+        <div class="fact-grid__item">
+          <dt class="fact-grid__term">Issued</dt>
+          <dd class="fact-grid__value">17.10.2026</dd>
+        </div>
+        <div class="fact-grid__item">
+          <dt class="fact-grid__term">Expires</dt>
+          <dd class="fact-grid__value">17.10.2028</dd>
+        </div>
+      </dl>
+
+      <section class="mobile-sheet__section" aria-labelledby="recent-scans-title">
+        <div class="mobile-sheet__heading">
+          <h2 class="mobile-sheet__title mobile-sheet__title--sm" id="recent-scans-title">Recent scans</h2>
+          <a class="text-link mobile-sheet__link" href="#">View all</a>
+        </div>
+        <div class="scroll-row">
+        <article class="scan-card">
+          <div class="scan-card__head">
+            <span class="avatar avatar--lg" aria-hidden="true">JN</span>
+            <span class="status-badge status-badge--success"><span class="icon icon--arrow-up" aria-hidden="true"></span>Valid</span>
+          </div>
+          <h3 class="scan-card__name">Ngwa Jane</h3>
+          <p class="scan-card__time">14:32</p>
+        </article>
+        <article class="scan-card">
+          <div class="scan-card__head">
+            <span class="avatar avatar--lg" aria-hidden="true">TE</span>
+            <span class="status-badge status-badge--danger"><span class="icon icon--arrow-down" aria-hidden="true"></span>Expired</span>
+          </div>
+          <h3 class="scan-card__name">Tabi Eric</h3>
+          <p class="scan-card__time">14:10</p>
+        </article>
+        <article class="scan-card">
+          <div class="scan-card__head">
+            <span class="avatar avatar--lg" aria-hidden="true">FG</span>
+            <span class="status-badge status-badge--success"><span class="icon icon--arrow-up" aria-hidden="true"></span>Valid</span>
+          </div>
+          <h3 class="scan-card__name">Fon Grace</h3>
+          <p class="scan-card__time">13:52</p>
+        </article>
+        </div>
+      </section>
+
+      <div class="verify-actions">
+        <a class="button button--primary" href="#"><span class="icon icon--scan" aria-hidden="true"></span>Scan another card</a>
+        <a class="text-link mobile-sheet__link" href="#">Enter card number instead</a>
+      </div>
+    </main>
+
+    <nav class="bottom-nav" aria-label="App">
+      <a class="bottom-nav__item bottom-nav__item--active" href="verify_card_mobile.html" aria-current="page"><span class="icon icon--scan" aria-hidden="true"></span>Scan</a>
+      <a class="bottom-nav__item" href="#"><span class="icon icon--list" aria-hidden="true"></span>History</a>
+      <a class="bottom-nav__item" href="#"><span class="icon icon--card" aria-hidden="true"></span>Cards</a>
+      <a class="bottom-nav__item" href="#"><span class="icon icon--users" aria-hidden="true"></span>Profile</a>
+    </nav>
+    </div>
+  </body>
+</html>

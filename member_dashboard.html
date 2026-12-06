@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My card · Fidelity</title>
+    <link rel="icon" href="assets/icons/fidelity-mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="assets/css/tokens.css" />
+    <link rel="stylesheet" href="assets/css/icons.css" />
+    <link rel="stylesheet" href="assets/css/base.css" />
+    <link rel="stylesheet" href="assets/css/components.css" />
+    <link rel="stylesheet" href="assets/css/layout.css" />
+    <link rel="stylesheet" href="assets/css/console.css" />
+  </head>
+  <body>
+    <header class="page-header">
+      <nav class="console-nav" aria-label="Primary">
+        <div class="console-nav__links">
+          <a class="console-nav__link console-nav__link--active" href="member_dashboard.html" aria-current="page"><span class="icon icon--card" aria-hidden="true"></span>My card</a>
+          <a class="console-nav__link" href="#"><span class="icon icon--wallet" aria-hidden="true"></span>Payments</a>
+          <a class="console-nav__link" href="#"><span class="icon icon--renew" aria-hidden="true"></span>Renewals</a>
+          <a class="console-nav__link" href="#"><span class="icon icon--list" aria-hidden="true"></span>Activity</a>
+          <a class="console-nav__link" href="#"><span class="icon icon--help" aria-hidden="true"></span>Help</a>
+        </div>
+        <div class="console-nav__user">
+          <button class="console-nav__bell" type="button" aria-label="Notifications"><span class="icon icon--bell" aria-hidden="true"></span></button>
+          <span class="avatar avatar--md" aria-hidden="true">JN</span>
+          <p class="console-nav__identity">
+            <span class="console-nav__name">Jane Ngwa</span>
+            <span class="console-nav__role">Premium member</span>
+          </p>
+        </div>
+      </nav>
+
+      <div class="console-hero">
+        <div class="console-hero__heading">
+          <span class="brand-mark brand-mark--lg"><span class="icon icon--fidelity-sun" aria-hidden="true"></span></span>
+          <h1 class="console-hero__title">Jane Ngwa</h1>
+          <span class="chip"><span class="chip__dot" aria-hidden="true"></span>Premium member</span>
+          <span class="chip"><span class="icon icon--check" aria-hidden="true"></span>Verified today 14:32</span>
+        </div>
+        <div class="console-hero__actions">
+          <button class="button button--icon" type="button" aria-label="Search"><span class="icon icon--search" aria-hidden="true"></span></button>
+          <a class="button button--primary" href="#">Show QR code</a>
+        </div>
+      </div>
+
+      <div class="stat-grid">
+        <section class="stat">
+          <h2 class="stat__label">Card valid for</h2>
+          <p class="stat__value">727 days</p>
+          <dl class="stat__rows">
+            <div class="stat__row"><dt>Issued</dt><dd class="stat__row-value">17 Oct 2026</dd></div>
+            <div class="stat__row"><dt>Expires</dt><dd class="stat__row-value">17 Oct 2028</dd></div>
+          </dl>
+        </section>
+        <section class="stat">
+          <h2 class="stat__label">Validity used (1%)</h2>
+          <p class="stat__value">Active</p>
+          <dl class="stat__rows">
+            <div class="stat__row"><dt>Tier</dt><dd class="stat__row-value">Premium</dd></div>
+          </dl>
+          <div class="dot-meter" role="img" aria-label="1% of validity used"><span class="dot-meter__dot"></span><span class="dot-meter__dot dot-meter__dot--lg"></span><span class="dot-meter__dot dot-meter__dot--empty"></span><span class="dot-meter__dot dot-meter__dot--empty"></span><span class="dot-meter__dot dot-meter__dot--empty"></span><span class="dot-meter__dot dot-meter__dot--empty"></span><span class="dot-meter__dot dot-meter__dot--empty"></span><span class="dot-meter__dot dot-meter__dot--empty"></span><span class="dot-meter__dot dot-meter__dot--empty"></span><span class="dot-meter__dot dot-meter__dot--empty"></span><span class="dot-meter__dot dot-meter__dot--empty"></span><span class="dot-meter__dot dot-meter__dot--empty"></span><span class="dot-meter__dot dot-meter__dot--empty"></span><span class="dot-meter__dot dot-meter__dot--empty"></span><span class="dot-meter__dot dot-meter__dot--empty"></span><span class="dot-meter__dot dot-meter__dot--empty"></span><span class="dot-meter__dot dot-meter__dot--empty"></span><span class="dot-meter__dot dot-meter__dot--empty"></span><span class="dot-meter__dot dot-meter__dot--empty"></span><span class="dot-meter__dot dot-meter__dot--empty"></span><span class="dot-meter__dot dot-meter__dot--empty"></span><span class="dot-meter__dot dot-meter__dot--empty"></span><span class="dot-meter__dot dot-meter__dot--empty"></span><span class="dot-meter__dot dot-meter__dot--empty"></span><span class="dot-meter__dot dot-meter__dot--empty"></span></div>
+        </section>
+        <section class="stat">
+          <h2 class="stat__label">Paid to date</h2>
+          <p class="stat__value">$25<span class="amount__cents">.00</span></p>
+          <dl class="stat__rows">
+            <div class="stat__row"><dt>Card fee</dt><dd class="stat__row-value">$25.00</dd></div>
+            <div class="stat__row"><dt>Replacements</dt><dd class="stat__row-value">$0.00</dd></div>
+          </dl>
+        </section>
+        <section class="stat">
+          <h2 class="stat__label">Scans this month</h2>
+          <p class="stat__value">4</p>
+        </section>
+      </div>
+    </header>
+
+    <main class="page-sheet console-sheet">
+      <div class="tab-bar">
+        <nav class="tab-bar__tabs" aria-label="Card sections">
+            <a class="tab-bar__tab tab-bar__tab--active" href="#" aria-current="page">My cards</a>
+            <a class="tab-bar__tab" href="#">Payment methods</a>
+        </nav>
+        <div class="toolbar">
+            <a class="toolbar__action" href="#"><span class="icon icon--scan" aria-hidden="true"></span>Show QR</a>
+            <a class="toolbar__action" href="#"><span class="icon icon--download" aria-hidden="true"></span>Download</a>
+            <span class="toolbar__divider" aria-hidden="true"></span>
+            <a class="toolbar__action" href="#"><span class="icon icon--renew" aria-hidden="true"></span>Renew</a>
+            <a class="toolbar__action" href="#"><span class="icon icon--upload" aria-hidden="true"></span>Upgrade</a>
+            <a class="toolbar__action" href="#"><span class="icon icon--shield" aria-hidden="true"></span>Report lost</a>
+        </div>
+      </div>
+
+      <section class="console-sheet__section" aria-label="My cards">
+        <div class="tile-grid">
+        <article class="portal-tile portal-tile--raised">
+          <div class="portal-tile__head">
+            <span class="portal-tile__icon portal-tile__icon--brand"><span class="icon icon--fidelity-sun" aria-hidden="true"></span></span>
+            <span class="portal-tile__meta portal-tile__meta--spaced">•••• 817-3</span>
+          </div>
+          <p class="portal-tile__label">Fidelity Premium</p>
+          <p class="portal-tile__value portal-tile__value--mono">FC-004817-3</p>
+        </article>
+        <article class="portal-tile">
+          <div class="portal-tile__head">
+            <span class="portal-tile__icon"><span class="icon icon--scan" aria-hidden="true"></span></span>
+            <span class="portal-tile__meta portal-tile__meta--spaced">Saved offline</span>
+          </div>
+          <p class="portal-tile__label">Digital card</p>
+          <p class="portal-tile__value">Ready to scan</p>
+        </article>
+        <article class="portal-tile">
+          <div class="portal-tile__head">
+            <span class="portal-tile__icon"><span class="icon icon--wallet" aria-hidden="true"></span></span>
+            <span class="portal-tile__meta portal-tile__meta--spaced">•••• 0512</span>
+          </div>
+          <p class="portal-tile__label">M-Pesa</p>
+          <p class="portal-tile__value">+243 ••• 512</p>
+        </article>
+        <a class="add-tile" href="#"><span class="icon icon--plus" aria-hidden="true"></span>Add payment method</a>
+        </div>
+      </section>
+
+      <section class="console-sheet__section" aria-labelledby="activity-title">
+        <div class="section-heading">
+          <div>
+            <h2 class="section-heading__title section-heading__title--lg" id="activity-title">Activity</h2>
+            <p class="section-heading__lead">Every time your card is used or scanned, it shows up here.</p>
+          </div>
+          <a class="button button--primary" href="#">View all</a>
+        </div>
+        <div class="record-row record-row--compact">
+          <article class="record-card">
+            <header class="record-card__head">
+              <span class="avatar" aria-hidden="true"><span class="icon icon--check" aria-hidden="true"></span></span>
+              <h3 class="record-card__title">Card verified</h3>
+              <span class="status-badge status-badge--success"><span class="icon icon--arrow-up" aria-hidden="true"></span>Valid</span>
+            </header>
+            <p class="record-card__value">14:32</p>
+            <p class="record-card__meta">Today · Registry Office 01</p>
+            <div class="record-card__foot">
+              <svg class="sparkline sparkline--rising" viewBox="0 0 90 40" aria-hidden="true"><polyline points="0,36 8,26 16,34 24,24 32,30 40,28 48,30 56,18 64,26 72,16 80,12 88,4" /><circle class="sparkline__end" cx="88" cy="4" r="2" /></svg>
+            </div>
+          </article>
+          <article class="record-card">
+            <header class="record-card__head">
+              <span class="avatar" aria-hidden="true">EV</span>
+              <h3 class="record-card__title">Event entry</h3>
+              <span class="status-badge status-badge--success"><span class="icon icon--arrow-up" aria-hidden="true"></span>Valid</span>
+            </header>
+            <p class="record-card__value">18:05</p>
+            <p class="record-card__meta">Yesterday · Community hall</p>
+            <div class="record-card__foot">
+              <svg class="sparkline sparkline--rising" viewBox="0 0 90 40" aria-hidden="true"><polyline points="0,36 8,26 16,32 24,20 32,28 40,24 48,30 56,18 64,26 72,12 80,20 88,4" /><circle class="sparkline__end" cx="88" cy="4" r="2" /></svg>
+            </div>
+          </article>
+          <article class="record-card">
+            <header class="record-card__head">
+              <span class="avatar" aria-hidden="true">$</span>
+              <h3 class="record-card__title">Payment</h3>
+              <span class="status-badge status-badge--success"><span class="icon icon--arrow-up" aria-hidden="true"></span>Paid</span>
+            </header>
+            <p class="record-card__value">$25<span class="amount__cents">.00</span></p>
+            <p class="record-card__meta">17 Oct · M-Pesa</p>
+            <div class="record-card__foot">
+              <svg class="sparkline sparkline--rising" viewBox="0 0 90 40" aria-hidden="true"><polyline points="0,38 20,38 40,38 60,38 68,38 76,4 88,4" /><circle class="sparkline__end" cx="88" cy="4" r="2" /></svg>
+            </div>
+          </article>
+          <article class="record-card">
+            <header class="record-card__head">
+              <span class="avatar" aria-hidden="true">FC</span>
+              <h3 class="record-card__title">Card collected</h3>
+              <span class="status-badge status-badge--success"><span class="icon icon--arrow-up" aria-hidden="true"></span>Active</span>
+            </header>
+            <p class="record-card__value">10:12</p>
+            <p class="record-card__meta">17 Oct · Office 01</p>
+            <div class="record-card__foot">
+              <svg class="sparkline sparkline--rising" viewBox="0 0 90 40" aria-hidden="true"><polyline points="0,38 10,38 20,34 30,32 40,26 50,24 60,22 70,16 80,14 88,4" /><circle class="sparkline__end" cx="88" cy="4" r="2" /></svg>
+            </div>
+          </article>
+          <article class="record-card">
+            <header class="record-card__head">
+              <span class="avatar" aria-hidden="true">AP</span>
+              <h3 class="record-card__title">Approved</h3>
+              <span class="status-badge status-badge--success"><span class="icon icon--arrow-up" aria-hidden="true"></span>Done</span>
+            </header>
+            <p class="record-card__value">09:40</p>
+            <p class="record-card__meta">17 Oct · Supervisor</p>
+            <div class="record-card__foot">
+              <svg class="sparkline sparkline--rising" viewBox="0 0 90 40" aria-hidden="true"><polyline points="0,38 10,30 20,28 30,24 40,18 50,16 60,12 70,12 80,6 88,4" /><circle class="sparkline__end" cx="88" cy="4" r="2" /></svg>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
