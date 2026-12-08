@@ -4,18 +4,25 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Sign in · Fidelity</title>
-    <link rel="icon" href="assets/icons/fidelity-mark.svg" type="image/svg+xml" />
+    <link
+      rel="icon"
+      href="assets/icons/fidelity-mark.svg"
+      type="image/svg+xml"
+    />
     <link rel="stylesheet" href="assets/css/tokens.css" />
     <link rel="stylesheet" href="assets/css/icons.css" />
     <link rel="stylesheet" href="assets/css/base.css" />
     <link rel="stylesheet" href="assets/css/components.css" />
     <link rel="stylesheet" href="assets/css/layout.css" />
+    <script src="js/signin_member.js" defer></script>
   </head>
   <body>
     <header class="page-header">
       <div class="site-bar">
         <a class="brand" href="index.html">
-          <span class="brand-mark"><span class="icon icon--fidelity-sun" aria-hidden="true"></span></span>
+          <span class="brand-mark"
+            ><span class="icon icon--fidelity-sun" aria-hidden="true"></span
+          ></span>
           <span class="brand__name">
             <span class="brand__wordmark">FIDELITY</span>
             <span>Members</span>
@@ -23,10 +30,19 @@
         </a>
         <div class="site-bar__actions">
           <div class="lang-switch" role="group" aria-label="Language">
-            <button class="lang-switch__option lang-switch__option--active" type="button">FR</button>
+            <button
+              class="lang-switch__option lang-switch__option--active"
+              type="button"
+            >
+              FR
+            </button>
             <button class="lang-switch__option" type="button">EN</button>
           </div>
-          <a class="text-link text-link--inverse" href="fidelity_staff_portal.html">Registry staff portal</a>
+          <a
+            class="text-link text-link--inverse"
+            href="fidelity_staff_portal.html"
+            >Registry staff portal</a
+          >
         </div>
       </div>
 
@@ -34,10 +50,19 @@
         <div>
           <div class="page-hero__heading">
             <h1 class="page-hero__title">Welcome back</h1>
-            <span class="chip"><span class="icon icon--shield" aria-hidden="true"></span>PIN protected</span>
-            <span class="chip"><span class="icon icon--globe" aria-hidden="true"></span>8 currencies</span>
+            <span class="chip"
+              ><span class="icon icon--shield" aria-hidden="true"></span>PIN
+              protected</span
+            >
+            <span class="chip"
+              ><span class="icon icon--globe" aria-hidden="true"></span>8
+              currencies</span
+            >
           </div>
-          <p class="page-hero__lead">One card for identity, transport, payments and community life in the kingdom.</p>
+          <p class="page-hero__lead">
+            One card for identity, transport, payments and community life in the
+            kingdom.
+          </p>
         </div>
       </div>
     </header>
@@ -47,12 +72,22 @@
         <section class="auth-layout__main" aria-labelledby="sign-in-title">
           <header class="auth-panel__header">
             <h2 class="auth-panel__title" id="sign-in-title">Sign in</h2>
-            <p class="auth-panel__lead">Use the email address you registered with.</p>
+            <p class="auth-panel__lead">
+              Use the email address you registered with.
+            </p>
           </header>
 
-          <form class="auth-panel__form" action="enter_pin.html" method="get">
+          <form
+            class="auth-panel__form"
+            action="enter_pin.html"
+            method="get"
+            id="registerForm"
+          >
             <div class="auth-panel__narrow auth-panel__form">
-              <button class="button button--secondary button--block" type="button">
+              <button
+                class="button button--secondary button--block"
+                type="button"
+              >
                 <span class="icon icon--scan-face" aria-hidden="true"></span>
                 Sign in with fingerprint or Face ID
               </button>
@@ -60,8 +95,16 @@
               <p class="auth-panel__divider">or use your password</p>
 
               <div class="form-field">
-                <label class="form-field__label" for="member-email">Email address</label>
-                <input class="text-input" id="member-email" type="email" placeholder="you@example.com" autocomplete="email" />
+                <label class="form-field__label" for="member-email"
+                  >Email address</label
+                >
+                <input
+                  class="text-input"
+                  id="member-email"
+                  type="email"
+                  placeholder="you@example.com"
+                  autocomplete="email"
+                />
               </div>
 
               <div class="form-field">
@@ -70,40 +113,65 @@
                   <a class="text-link" href="#">Forgot password?</a>
                 </div>
                 <div class="password-input">
-                  <input class="text-input text-input--password" id="member-password" type="password" value="password123" autocomplete="current-password" />
-                  <button class="password-input__toggle" type="button">Show</button>
+                  <input
+                    class="text-input text-input--password"
+                    id="member-password"
+                    type="password"
+                    value="password123"
+                    autocomplete="current-password"
+                  />
+                  <button class="password-input__toggle" type="button">
+                    Show
+                  </button>
                 </div>
               </div>
             </div>
 
-            <button class="button button--primary button--block" type="submit">Sign in</button>
+            <button class="button button--primary button--block" type="submit">
+              Sign in
+            </button>
 
             <div class="auth-panel__narrow auth-panel__form">
               <p class="notice">
                 <span class="icon icon--shield" aria-hidden="true"></span>
-                <span>Accounts lock for 15 minutes after 5 wrong attempts. We email you about every new sign-in.</span>
+                <span
+                  >Accounts lock for 15 minutes after 5 wrong attempts. We email
+                  you about every new sign-in.</span
+                >
               </p>
 
               <div class="auth-panel__footer">
                 <p>New to Fidelity?</p>
-                <a class="button button--secondary" href="sign_up.html">Create an account</a>
+                <a class="button button--secondary" href="sign_up.html"
+                  >Create an account</a
+                >
               </div>
             </div>
           </form>
         </section>
 
         <aside class="auth-layout__aside">
-          <article class="fidelity-card" aria-label="Fidelity Card Premium preview">
+          <article
+            class="fidelity-card"
+            aria-label="Fidelity Card Premium preview"
+          >
             <div class="fidelity-card__top">
-              <p class="fidelity-card__brand"><span class="icon icon--fidelity-sun" aria-hidden="true"></span>FIDELITY CARD</p>
+              <p class="fidelity-card__brand">
+                <span class="icon icon--fidelity-sun" aria-hidden="true"></span
+                >FIDELITY CARD
+              </p>
               <p class="fidelity-card__tier">PREMIUM</p>
             </div>
             <div class="fidelity-card__holder" aria-hidden="true">
               <span class="fidelity-card__photo"></span>
               <span class="fidelity-card__lines">
-                <span class="fidelity-card__line fidelity-card__line--primary"></span>
+                <span
+                  class="fidelity-card__line fidelity-card__line--primary"
+                ></span>
                 <span class="fidelity-card__line"></span>
-                <span class="fidelity-card__line fidelity-card__line--secondary"></span>
+                <span
+                  class="fidelity-card__line fidelity-card__line--secondary"
+                ></span>
               </span>
             </div>
             <div class="fidelity-card__bottom">
@@ -115,9 +183,18 @@
           <section class="info-panel">
             <h3 class="info-panel__title">Your card, online</h3>
             <ul class="checklist">
-              <li class="checklist__item"><span class="icon icon--check" aria-hidden="true"></span>See your card and its validity</li>
-              <li class="checklist__item"><span class="icon icon--check" aria-hidden="true"></span>Show your QR code for verification</li>
-              <li class="checklist__item"><span class="icon icon--check" aria-hidden="true"></span>Renew, upgrade or report a lost card</li>
+              <li class="checklist__item">
+                <span class="icon icon--check" aria-hidden="true"></span>See
+                your card and its validity
+              </li>
+              <li class="checklist__item">
+                <span class="icon icon--check" aria-hidden="true"></span>Show
+                your QR code for verification
+              </li>
+              <li class="checklist__item">
+                <span class="icon icon--check" aria-hidden="true"></span>Renew,
+                upgrade or report a lost card
+              </li>
             </ul>
           </section>
         </aside>

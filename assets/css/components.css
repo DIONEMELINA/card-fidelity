@@ -135,7 +135,11 @@
 }
 
 .button--primary {
-  background: linear-gradient(to bottom, var(--color-button-start), var(--color-button-end));
+  background: linear-gradient(
+    to bottom,
+    var(--color-button-start),
+    var(--color-button-end)
+  );
   color: var(--color-text-inverse);
   box-shadow: var(--shadow-button);
 }
@@ -214,6 +218,15 @@
   color: var(--color-text-muted);
   font-size: var(--font-size-sm);
 }
+.status {
+  color: var(--color-danger-text);
+  font-size: var(--font-size-sm);
+  line-height: 16px;
+}
+
+.status:empty {
+  display: none;
+}
 
 .text-input {
   width: 100%;
@@ -235,12 +248,31 @@
 .text-input:focus {
   border-color: var(--color-border-focus);
 }
+.text-input.invalid,
+.text-input.invalid:focus {
+  border-color: var(--color-danger);
+  box-shadow: 0 0 0 3px rgba(220, 45, 30, 0.12);
+}
 
 .text-input--mono {
   font-family: var(--font-family-mono);
   letter-spacing: 0.02em;
 }
 
+.phone-input {
+  display: flex;
+  gap: 8px;
+}
+
+.phone-input .phone-input__code {
+  flex: 0 0 120px;
+  width: 120px;
+}
+
+.phone-input .phone-input__number {
+  flex: 1;
+  min-width: 0;
+}
 .text-input--password {
   font-size: var(--font-size-md);
   letter-spacing: -0.04em;
@@ -315,6 +347,14 @@
   text-align: center;
   outline: none;
 }
+.checkbox-field__control.invalid {
+  outline: 2px solid var(--color-danger);
+  outline-offset: 2px;
+}
+
+.checkbox-field + .status {
+  margin-top: -8px;
+}
 
 .pin-input__cell--filled {
   border-color: var(--color-ink);
@@ -323,6 +363,19 @@
 .pin-input__cell--current,
 .pin-input__cell:focus {
   border: 2px solid var(--color-ink);
+}
+#form-status:empty {
+  display: none;
+}
+
+#form-status.error {
+  padding: 8px 12px;
+  border: 1px solid var(--color-danger);
+  border-radius: var(--radius-sm);
+  background: var(--color-danger-surface);
+  color: var(--color-danger-text);
+  font-size: var(--font-size-sm);
+  line-height: 16px;
 }
 
 .pin-input--tall .pin-input__cell {

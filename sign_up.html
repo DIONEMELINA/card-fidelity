@@ -4,7 +4,11 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Create your account · Fidelity</title>
-    <link rel="icon" href="assets/icons/fidelity-mark.svg" type="image/svg+xml" />
+    <link
+      rel="icon"
+      href="assets/icons/fidelity-mark.svg"
+      type="image/svg+xml"
+    />
     <link rel="stylesheet" href="assets/css/tokens.css" />
     <link rel="stylesheet" href="assets/css/icons.css" />
     <link rel="stylesheet" href="assets/css/base.css" />
@@ -15,7 +19,9 @@
     <header class="page-header">
       <div class="site-bar">
         <a class="brand" href="index.html">
-          <span class="brand-mark"><span class="icon icon--fidelity-sun" aria-hidden="true"></span></span>
+          <span class="brand-mark"
+            ><span class="icon icon--fidelity-sun" aria-hidden="true"></span
+          ></span>
           <span class="brand__name">
             <span class="brand__wordmark">FIDELITY</span>
             <span>Members</span>
@@ -23,7 +29,12 @@
         </a>
         <div class="site-bar__actions">
           <div class="lang-switch" role="group" aria-label="Language">
-            <button class="lang-switch__option lang-switch__option--active" type="button">FR</button>
+            <button
+              class="lang-switch__option lang-switch__option--active"
+              type="button"
+            >
+              FR
+            </button>
             <button class="lang-switch__option" type="button">EN</button>
           </div>
           <a class="text-link text-link--inverse" href="index.html">Sign in</a>
@@ -34,18 +45,35 @@
         <div>
           <div class="page-hero__heading">
             <h1 class="page-hero__title">Create your account</h1>
-            <span class="chip"><span class="chip__dot" aria-hidden="true"></span>Takes 2 minutes</span>
-            <span class="chip"><span class="icon icon--wallet" aria-hidden="true"></span>M-Pesa, Orange, Airtel or card</span>
+            <span class="chip"
+              ><span class="chip__dot" aria-hidden="true"></span>Takes 2
+              minutes</span
+            >
+            <span class="chip"
+              ><span class="icon icon--wallet" aria-hidden="true"></span>M-Pesa,
+              Orange, Airtel or card</span
+            >
           </div>
-          <p class="page-hero__lead">Apply for your Fidelity Card, pay, and follow it all the way to collection.</p>
+          <p class="page-hero__lead">
+            Apply for your Fidelity Card, pay, and follow it all the way to
+            collection.
+          </p>
         </div>
       </div>
     </header>
 
     <main class="page-sheet">
       <div class="auth-layout">
-        <ol class="step-progress auth-layout__steps" aria-label="Registration progress">
-          <li class="step-progress__step step-progress__step--current" aria-current="step">1 · Your details</li>
+        <ol
+          class="step-progress auth-layout__steps"
+          aria-label="Registration progress"
+        >
+          <li
+            class="step-progress__step step-progress__step--current"
+            aria-current="step"
+          >
+            1 · Your details
+          </li>
           <li class="step-progress__step">2 · Verify email</li>
           <li class="step-progress__step">3 · Admin review</li>
         </ol>
@@ -53,45 +81,112 @@
         <section class="auth-layout__main" aria-labelledby="details-title">
           <header class="auth-panel__header">
             <h2 class="auth-panel__title" id="details-title">Your details</h2>
-            <p class="auth-panel__lead">Fields marked here appear on your account, not on the card.</p>
+            <p class="auth-panel__lead">
+              Fields marked here appear on your account, not on the card.
+            </p>
           </header>
 
-          <form class="auth-panel__form" action="verify_email.html" method="get">
+          <form
+            class="auth-panel__form"
+            action="verify_email.html"
+            method="get"
+            id="register-form"
+            novalidate
+          >
             <div class="auth-panel__narrow auth-panel__form">
               <div class="form-grid form-grid--two">
                 <div class="form-field">
-                  <label class="form-field__label" for="first-name">First name</label>
-                  <input class="text-input" id="first-name" type="text" value="Jane" autocomplete="given-name" />
+                  <label class="form-field__label" for="first-name"
+                    >First name</label
+                  >
+                  <input
+                    class="text-input"
+                    id="first-name"
+                    type="text"
+                    placeholder="Jane"
+                    autocomplete="given-name"
+                  />
+                  <small id="first-nameStatus" class="status"></small>
                 </div>
                 <div class="form-field">
                   <label class="form-field__label" for="surname">Surname</label>
-                  <input class="text-input" id="surname" type="text" value="Ngwa" autocomplete="family-name" />
+                  <input
+                    class="text-input"
+                    id="surname"
+                    type="text"
+                    placeholder="Ngwa"
+                    autocomplete="family-name"
+                  />
+                  <small id="surnameStatus" class="status"></small>
                 </div>
               </div>
 
               <div class="form-field">
-                <label class="form-field__label" for="email">Email address</label>
-                <input class="text-input" id="email" type="email" value="jane.ngwa@mail.com" autocomplete="email" />
+                <label class="form-field__label" for="email"
+                  >Email address</label
+                >
+                <input
+                  class="text-input"
+                  id="email"
+                  type="email"
+                  placeholder="jane.ngwa@mail.com"
+                  autocomplete="email"
+                />
+                <small id="emailStatus" class="status"></small>
               </div>
 
               <div class="form-field">
-                <label class="form-field__label" for="phone">Phone number</label>
-                <input class="text-input" id="phone" type="tel" value="+243 8XX XXX XXX" autocomplete="tel" />
+                <label class="form-field__label" for="phone"
+                  >Phone number</label
+                >
+                <div class="phone-input">
+                  <select
+                    class="text-input select-input phone-input__code"
+                    id="phone-code"
+                    aria-label="Country code"
+                  >
+                    <option value="+243" selected>DRC +243</option>
+                    <option value="+242">Congo +242</option>
+                    <option value="+257">Burundi +257</option>
+                    <option value="+250">Rwanda +250</option>
+                    <option value="+256">Uganda +256</option>
+                  </select>
+                  <input
+                    class="text-input phone-input__number"
+                    id="phone"
+                    type="tel"
+                    placeholder="8XX XXX XXX"
+                    autocomplete="tel-national"
+                  />
+                </div>
+                <small id="phoneStatus" class="status"></small>
               </div>
 
               <div class="form-grid form-grid--two">
                 <div class="form-field">
-                  <label class="form-field__label" for="country">Country of residence</label>
-                  <select class="text-input select-input" id="country" autocomplete="country-name">
-                    <option selected>Democratic Republic of Congo</option>
-                    <option>Republic of the Congo</option>
-                    <option>Burundi</option>
-                    <option>Rwanda</option>
-                    <option>Uganda</option>
+                  <label class="form-field__label" for="country"
+                    >Country of residence</label
+                  >
+                  <select
+                    class="text-input select-input"
+                    id="country"
+                    autocomplete="country-name"
+                  >
+                    <option value="COD" selected>
+                      Democratic Republic of Congo
+                    </option>
+                    <option value="COG">Republic of the Congo</option>
+                    <option value="BDI">Burundi</option>
+                    <option value="RWA">Rwanda</option>
+                    <option value="UGA">Uganda</option>
                   </select>
+                  <small id="countryStatus" class="status"></small>
                 </div>
+
                 <div class="form-field">
-                  <label class="form-field__label" for="currency">Preferred currency</label>
+                  <label class="form-field__label" for="currency"
+                    >Preferred currency</label
+                  >
                   <select class="text-input select-input" id="currency">
                     <option value="USD" selected>USD · US dollar</option>
                     <option value="CDF">CDF · Congolese franc</option>
@@ -99,20 +194,39 @@
                     <option value="EUR">EUR · Euro</option>
                     <option value="GBP">GBP · Pound sterling</option>
                   </select>
-                  <p class="form-field__hint">Prices are set in USD and converted for you</p>
+                  <small id="currencyStatus" class="status"></small>
+                  <p class="form-field__hint">
+                    Prices are set in USD and converted for you
+                  </p>
                 </div>
               </div>
 
               <div class="form-field">
-                <label class="form-field__label" for="password">Create password</label>
+                <label class="form-field__label" for="password"
+                  >Create password</label
+                >
                 <div class="password-input">
-                  <input class="text-input text-input--password" id="password" type="password" value="password12345" autocomplete="new-password" />
-                  <button class="password-input__toggle" type="button">Show</button>
+                  <input
+                    class="text-input text-input--password"
+                    id="password"
+                    type="password"
+                    autocomplete="new-password"
+                  />
+                  <button class="password-input__toggle" type="button">
+                    Show
+                  </button>
                 </div>
+                <small id="passwordStatus" class="status"></small>
                 <div class="strength-meter" aria-hidden="true">
-                  <span class="strength-meter__bar strength-meter__bar--filled"></span>
-                  <span class="strength-meter__bar strength-meter__bar--filled"></span>
-                  <span class="strength-meter__bar strength-meter__bar--filled"></span>
+                  <span
+                    class="strength-meter__bar strength-meter__bar--filled"
+                  ></span>
+                  <span
+                    class="strength-meter__bar strength-meter__bar--filled"
+                  ></span>
+                  <span
+                    class="strength-meter__bar strength-meter__bar--filled"
+                  ></span>
                   <span class="strength-meter__bar"></span>
                 </div>
                 <p class="form-field__meta">
@@ -122,41 +236,84 @@
               </div>
 
               <div class="form-field">
-                <label class="form-field__label" for="confirm-password">Confirm password</label>
-                <input class="text-input text-input--password" id="confirm-password" type="password" value="password12345" autocomplete="new-password" />
+                <label class="form-field__label" for="confirm-password"
+                  >Confirm password</label
+                >
+                <input
+                  class="text-input text-input--password"
+                  id="confirm-password"
+                  type="password"
+                  autocomplete="new-password"
+                />
+                <small id="confirm-passwordStatus" class="status"></small>
               </div>
 
               <label class="checkbox-field">
-                <input class="checkbox-field__control" type="checkbox" checked />
-                <span>I agree to the <a class="text-link" href="#">terms of use</a> and <a class="text-link" href="#">privacy policy</a>.</span>
+                <input
+                  class="checkbox-field__control"
+                  id="terms"
+                  type="checkbox"
+                />
+                <span
+                  >I agree to the
+                  <a class="text-link" href="#">terms of use</a> and
+                  <a class="text-link" href="#">privacy policy</a>.</span
+                >
               </label>
+              <small id="termsStatus" class="status"></small>
             </div>
+            <p id="form-status" role="alert"></p>
 
-            <button class="button button--primary button--block" type="submit">Create account</button>
+            <button
+              class="button button--primary button--block"
+              id="submit-btn"
+              type="submit"
+            >
+              Create account
+            </button>
 
             <div class="auth-panel__narrow auth-panel__form">
-              <p class="auth-panel__note">Already have an account? <a class="text-link text-link--strong" href="index.html">Sign in</a></p>
+              <p class="auth-panel__note">
+                Already have an account?
+                <a class="text-link text-link--strong" href="index.html"
+                  >Sign in</a
+                >
+              </p>
 
               <p class="notice">
                 <span class="icon icon--users" aria-hidden="true"></span>
-                <span>Registry staff do not sign up here. Staff and admin accounts are created by the super admin after credentials are checked.</span>
+                <span
+                  >Registry staff do not sign up here. Staff and admin accounts
+                  are created by the super admin after credentials are
+                  checked.</span
+                >
               </p>
             </div>
           </form>
         </section>
 
         <aside class="auth-layout__aside">
-          <article class="fidelity-card" aria-label="Fidelity Card Standard preview">
+          <article
+            class="fidelity-card"
+            aria-label="Fidelity Card Standard preview"
+          >
             <div class="fidelity-card__top">
-              <p class="fidelity-card__brand"><span class="icon icon--fidelity-sun" aria-hidden="true"></span>FIDELITY CARD</p>
+              <p class="fidelity-card__brand">
+                <span class="icon icon--fidelity-sun" aria-hidden="true"></span
+                >FIDELITY CARD
+              </p>
               <p class="fidelity-card__tier">STANDARD</p>
             </div>
             <div class="fidelity-card__holder" aria-hidden="true">
               <span class="fidelity-card__photo"></span>
               <span class="fidelity-card__lines">
-                <span class="fidelity-card__line fidelity-card__line--primary"></span>
+                <span
+                  class="fidelity-card__line fidelity-card__line--primary"
+                ></span>
                 <span class="fidelity-card__line"></span>
-                <span class="fidelity-card__line fidelity-card__line--secondary"></span>
+                <span
+                  class="fidelity-card__line fidelity-card__line--secondary"
+                ></span>
               </span>
             </div>
             <div class="fidelity-card__bottom">
@@ -168,13 +325,23 @@
           <section class="info-panel">
             <h3 class="info-panel__title">Choose your tier later</h3>
             <ul class="checklist">
-              <li class="checklist__item"><span class="icon icon--check" aria-hidden="true"></span>Standard $5 · Gold $10 · Premium $25</li>
-              <li class="checklist__item"><span class="icon icon--check" aria-hidden="true"></span>Pay in USD, CDF or six other currencies</li>
-              <li class="checklist__item"><span class="icon icon--check" aria-hidden="true"></span>Same security on every tier</li>
+              <li class="checklist__item">
+                <span class="icon icon--check" aria-hidden="true"></span
+                >Standard $5 · Gold $10 · Premium $25
+              </li>
+              <li class="checklist__item">
+                <span class="icon icon--check" aria-hidden="true"></span>Pay in
+                USD, CDF or six other currencies
+              </li>
+              <li class="checklist__item">
+                <span class="icon icon--check" aria-hidden="true"></span>Same
+                security on every tier
+              </li>
             </ul>
           </section>
         </aside>
       </div>
     </main>
+    <script src="js/creat_account.js"></script>
   </body>
 </html>
